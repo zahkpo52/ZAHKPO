@@ -53,7 +53,7 @@ export function HomeHero() {
             <div className="flex shrink-0">
               {[
                 { src: "/team/husain-sangam-headshot.webp", alt: "Husain Sangam" },
-                { src: "/team/mustafa-bag-headshot.webp", alt: "Mustafa Bag" },
+                { src: "/team/mustafa-bag-2026-headshot.webp", alt: "Mustafa Bag" },
               ].map((p, i) => (
                 <Image
                   key={p.src}
