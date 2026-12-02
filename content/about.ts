@@ -85,6 +85,6 @@ export const timeline: { year: string; title: string; description: string }[] = 
     year: "Growth beyond limits",
     title: "Responsible scaling",
     description:
-      "From bookkeeping to CFO advisory - plus a commitment to GDPR-aligned security and planting a tree for every new engagement.",
+      "From bookkeeping to CFO advisory - plus a commitment to GDPR-aligned security.",
   },
 ];

@@ -239,7 +239,7 @@ export default function WhyZAHKPOPage() {
               description="Our mission goes beyond accurate delivery - we're committed to creating a positive impact on businesses, people and the environment."
             />
           </Reveal>
-          <Stagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <Stagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {csrInitiatives.map((c) => (
               <StaggerItem key={c.title}>
                 <Card className="h-full p-6">
