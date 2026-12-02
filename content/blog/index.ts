@@ -16,6 +16,8 @@ import SaJanuary, { meta as saJanuaryMeta } from "./self-assessment-31-january-p
 import CtDeadlines, { meta as ctDeadlinesMeta } from "./corporation-tax-deadlines-pay-file-penalties";
 import VatPenalties, { meta as vatPenaltiesMeta } from "./vat-penalties-late-returns-and-late-payment";
 import AiRole, { meta as aiRoleMeta } from "./role-of-zah-in-ai-driven-accounting";
+import PaymentsOnAccount, { meta as poaMeta } from "./self-assessment-payments-on-account";
+import FlatRate, { meta as flatRateMeta } from "./vat-flat-rate-scheme-limited-cost-test";
 
 export interface BlogPost {
   meta: BlogMeta;
@@ -38,6 +40,8 @@ export const posts: BlogPost[] = [
   { meta: ctDeadlinesMeta, Body: CtDeadlines },
   { meta: vatPenaltiesMeta, Body: VatPenalties },
   { meta: aiRoleMeta, Body: AiRole },
+  { meta: poaMeta, Body: PaymentsOnAccount },
+  { meta: flatRateMeta, Body: FlatRate },
 ].sort((a, b) => b.meta.date.localeCompare(a.meta.date));
 
 export function getPost(slug: string): BlogPost | undefined {
