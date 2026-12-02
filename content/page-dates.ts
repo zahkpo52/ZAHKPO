@@ -7,13 +7,13 @@
 export const SITE_CONTENT_DATE = "2026-11-13";
 
 export const pageDates: Record<string, string> = {
-  "/": "2026-11-27",
+  "/": "2026-12-02",
   "/nexus": "2026-11-17",
   "/uk-tax-deadlines": "2026-11-16",
   "/free-tools": "2026-11-16",
   "/about": "2026-11-27",
   "/services": SITE_CONTENT_DATE,
-  "/why-zah-kpo": SITE_CONTENT_DATE,
+  "/why-zah-kpo": "2026-12-02",
   "/blog": SITE_CONTENT_DATE,
   "/faq": SITE_CONTENT_DATE,
   "/careers": SITE_CONTENT_DATE,

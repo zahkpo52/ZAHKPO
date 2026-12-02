@@ -9,6 +9,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion";
 import { PageHero } from "@/components/marketing/page-hero";
 import { StatStrip } from "@/components/marketing/stat-strip";
 import { CTASection } from "@/components/marketing/cta-section";
+import { RiskRegister } from "@/components/marketing/risk-register";
 import { IconTile } from "@/components/marketing/icon-tile";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
@@ -49,6 +50,22 @@ export default function WhyZAHKPOPage() {
           </Link>
         </Button>
       </PageHero>
+
+      <Section id="risk-register" className="scroll-mt-24 border-b border-border bg-surface">
+        <Container>
+          <Reveal>
+            <SectionHeading
+              align="left"
+              eyebrow="Worried about outsourcing?"
+              title="We did the risk assessment for you"
+              description="You would never sign off a file without a working paper. So here is ours: every risk UK practices raise with us, the control we put in place, and the evidence you can test."
+            />
+          </Reveal>
+          <Reveal delay={0.05} className="mt-10">
+            <RiskRegister />
+          </Reveal>
+        </Container>
+      </Section>
 
       <Section>
         <Container>
