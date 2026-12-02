@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Check, CheckCircle2 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -13,20 +13,26 @@ import { RiskRegister } from "@/components/marketing/risk-register";
 import { IconTile } from "@/components/marketing/icon-tile";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
-import { csrInitiatives, whyDifferentiators } from "@/content/why";
-import { aboutValues } from "@/content/about";
-import { challenges } from "@/content/home";
-import { stats } from "@/content/stats";
+import {
+  csrInitiatives,
+  whyChallenges,
+  whyCompare,
+  whyDifferentiators,
+  whyModel,
+  whyResults,
+} from "@/content/why";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Why UK Accountancy Firms Outsource to Us",
+  title: "Why ZAH: Your Practice Operations Team",
   description:
-    "How ZAH KPO works with UK accountancy firms: a proactive team, SOP-driven delivery, a review on every job and a model built to help your practice grow.",
+    "Why UK practices choose ZAH KPO: every job reviewed twice, live status in ZAH Nexus, UK GDPR contracts in writing and capacity to grow without hiring.",
   path: "/why-zah-kpo",
   keywords: [
     "why outsource accounting",
+    "practice operations team",
     "accounting outsourcing partner",
-    "SOP-driven accounting outsourcing",
+    "ZAH Nexus",
+    "outsourcing for UK accountancy practices",
   ],
 });
 
@@ -38,38 +44,67 @@ export default function WhyZAHKPOPage() {
       <JsonLd data={breadcrumbSchema(crumbs)} />
       <PageHero
         eyebrow="Why ZAH"
-        title="What Differentiates Us"
-        description="Plenty of providers can process work. We built ZAH around the four things UK firms told us actually matter: Proactivity, Consistent Quality, Documented Process and Growth for your Practice."
+        title="Not outsourcing. Your practice's operations team."
+        description="Most providers take tasks off your desk and send them back. ZAH runs the operations behind your practice - the preparation, a second review, the deadlines and live visibility in ZAH Nexus - so your UK team can focus on clients and growth."
         crumbs={crumbs}
         image={{ src: "/images/city-skyline.jpg", mobileSrc: "/images/mobile/city-skyline-mobile.jpg" }}
       >
         <Button asChild size="lg" variant="accent">
           <Link href="/contact">
-            Book a Discovery Call
+            Test us on 3 free jobs
             <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         </Button>
       </PageHero>
 
-      <Section id="risk-register" className="scroll-mt-24 border-b border-border bg-surface">
+      <Section>
         <Container>
           <Reveal>
             <SectionHeading
               align="left"
-              eyebrow="Worried about outsourcing?"
-              title="We did the risk assessment for you"
-              description="You would never sign off a file without a working paper. So here is ours: every risk UK practices raise with us, the control we put in place, and the evidence you can test."
+              eyebrow="Why we are different"
+              title="Typical outsourcing, or practice operations"
+              description="Both take work off your desk. Only one lets you see it, trust it and grow with it."
             />
           </Reveal>
-          <Reveal delay={0.05} className="mt-10">
-            <RiskRegister />
+          <Reveal delay={0.05} className="mt-12 grid overflow-hidden rounded-2xl border border-border md:grid-cols-2">
+            <div className="bg-surface p-7 md:p-8">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.08em] text-muted-foreground">Typical outsourcing</h3>
+              <ul className="mt-4">
+                {whyCompare.map(([old]) => (
+                  <li key={old} className="flex gap-3 border-t border-border py-3.5 text-muted-foreground">
+                    <span aria-hidden="true" className="text-muted-foreground/60">✕</span>
+                    {old}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="theme-navy bg-[#031833] p-7 md:p-8">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.08em] text-[#e5b84a]">ZAH practice operations</h3>
+              <ul className="mt-4">
+                {whyCompare.map(([, zah]) => (
+                  <li key={zah} className="flex gap-3 border-t border-white/15 py-3.5 text-foreground">
+                    <Check className="mt-1 size-4 shrink-0 text-[#e5b84a]" aria-hidden="true" />
+                    {zah}
+                  </li>
+                ))}
+              </ul>
+            </div>
           </Reveal>
         </Container>
       </Section>
 
-      <Section>
+      <Section className="border-y border-border bg-surface">
         <Container>
-          <Stagger className="grid gap-6 md:grid-cols-2">
+          <Reveal>
+            <SectionHeading
+              align="left"
+              eyebrow="What you get"
+              title="Six things a ZAH practice can count on"
+              description="Each one is something you can check on a call or test on your 3 free jobs."
+            />
+          </Reveal>
+          <Stagger className="mt-12 grid gap-6 md:grid-cols-2">
             {whyDifferentiators.map((d, i) => (
               <StaggerItem key={d.title} className="h-full">
                 <Card interactive className="relative flex h-full flex-col overflow-hidden p-8">
@@ -80,7 +115,7 @@ export default function WhyZAHKPOPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <IconTile icon={d.icon} />
-                  <p className="mt-5 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
+                  <p className="mt-5 text-xs font-semibold uppercase tracking-[0.12em] text-[color:var(--primary-ink)]">
                     {d.tagline}
                   </p>
                   <h2 className="mt-2 text-xl font-semibold tracking-tight text-foreground">
@@ -103,6 +138,13 @@ export default function WhyZAHKPOPage() {
                       </li>
                     ))}
                   </ul>
+                  <Link
+                    href={d.href}
+                    className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[color:var(--primary-ink)] hover:underline"
+                  >
+                    {d.linkLabel}
+                    <ArrowRight className="size-4" aria-hidden="true" />
+                  </Link>
                 </Card>
               </StaggerItem>
             ))}
@@ -110,32 +152,50 @@ export default function WhyZAHKPOPage() {
         </Container>
       </Section>
 
-      <Section className="border-y border-border bg-surface">
+      <Section id="risk-register" className="scroll-mt-24 border-b border-border">
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="How we work"
-              title="Built for UK Accounting Firms."
-              // title="People first. Process driven. Technology enabled. Value focused."
-              description="Qualified professionals, proven processes and modern technology working together to deliver reliable, scalable accounting support."
-              // description="Four principles behind every engagement — and the reason firms stay with us."
+              align="left"
+              eyebrow="Worried about outsourcing?"
+              title="We did the risk assessment for you"
+              description="You would never sign off a file without a working paper. So here is ours: every risk UK practices raise with us, the control we put in place, and the evidence you can test."
             />
           </Reveal>
-          <Stagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {aboutValues.map((v) => (
-              <StaggerItem key={v.title}>
-                <Card className="h-full p-6">
-                  <IconTile icon={v.icon} />
-                  <h3 className="mt-4 font-semibold text-foreground">{v.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {v.description}
-                  </p>
-                </Card>
+          <Reveal delay={0.05} className="mt-10">
+            <RiskRegister />
+          </Reveal>
+        </Container>
+      </Section>
+
+      <Section className="bg-surface">
+        <Container>
+          <Reveal>
+            <SectionHeading align="left" eyebrow="How we work for you" title="Run. See. Grow." />
+          </Reveal>
+          <Stagger className="mt-12 grid gap-6 md:grid-cols-3">
+            {whyModel.map((p, i) => (
+              <StaggerItem key={p.title} className="h-full">
+                <div
+                  className={
+                    i === 1
+                      ? "theme-navy h-full rounded-2xl border border-[#031833] bg-[#031833] p-8"
+                      : "h-full rounded-2xl border border-border bg-background p-8 shadow-[0_10px_30px_rgba(3,24,51,0.06)]"
+                  }
+                >
+                  <p className="font-serif text-5xl leading-none text-[#e5b84a]">{p.n}</p>
+                  <h3 className="mt-4 text-2xl font-semibold text-foreground">{p.title}</h3>
+                  <p className={i === 1 ? "mt-1 font-semibold text-[#e5b84a]" : "mt-1 font-semibold text-[color:var(--primary-ink)]"}>{p.line}</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted-foreground">{p.text}</p>
+                </div>
               </StaggerItem>
             ))}
           </Stagger>
           <Reveal delay={0.1} className="mt-12">
-            <StatStrip stats={stats} />
+            <StatStrip stats={whyResults} />
+            <p className="mt-3 text-center text-xs text-muted-foreground">
+              Results from live engagements with UK practices.
+            </p>
           </Reveal>
         </Container>
       </Section>
@@ -145,12 +205,12 @@ export default function WhyZAHKPOPage() {
           <Reveal>
             <SectionHeading
               eyebrow="Challenges we solve"
-              title="The problems that bring firms to us"
-              description="If any of these sound familiar, a discovery call is the fastest way to see what changes."
+              title="The problems that bring practices to us"
+              description="If any of these sound familiar, a 30-minute call is the fastest way to see what changes."
             />
           </Reveal>
           <Stagger className="mx-auto mt-12 grid max-w-4xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {challenges.map((c) => (
+            {whyChallenges.map((c) => (
               <StaggerItem key={c.challenge}>
                 <Card className="h-full p-5">
                   <p className="text-sm font-medium text-muted-foreground line-through decoration-border">
