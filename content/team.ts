@@ -30,10 +30,10 @@ export const founders: Founder[] = [
     credential: "B.Com · ACCA Part-Qualified",
     bio: "Accounting professional with 5+ years of experience in UK accounting, management accounts, tax compliance, and KPO operations, supporting firms through efficient and scalable accounting solutions.",
     image: {
-      src: "/team/mustafa-bag.webp",
+      src: "/team/mustafa-bag-2026.webp",
       alt: "Mustafa Bag, Co-Founder & Director of ZAH KPO",
     },
-    headshot: "/team/mustafa-bag-headshot.webp",
+    headshot: "/team/mustafa-bag-2026-headshot.webp",
     expertise: ["UK Accounting", "Management Accounts", "Tax Compliance", "KPO Operations"],
     linkedin: "https://www.linkedin.com/in/mustafa-bag-764449228/",
   },
