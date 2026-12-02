@@ -779,14 +779,15 @@ export default function HomePage() {
               description="Our delivery centre in Khargone - a modern, secure workspace built for focused, confidential client work."
             />
           </Reveal>
-          <Stagger className="mt-12 grid gap-4 sm:grid-cols-2 md:gap-5">
+          <Stagger className="mt-12 grid gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3">
             {[
+              ["/images/office-workstations.webp", "Two ZAH KPO accountants working at their desks in the Khargone delivery centre"],
               ["/images/office-team.webp", "The ZAH KPO team at work in the open-plan office"],
               ["/images/office-cabin.webp", "A ZAH KPO accountant working at a dual-screen desk in a private cabin"],
             ].map(([src, alt]) => (
               <StaggerItem key={src}>
                 <div className="relative aspect-[3/2] overflow-hidden rounded-xl">
-                  <Image src={src} alt={alt} fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+                  <Image src={src} alt={alt} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" />
                 </div>
               </StaggerItem>
             ))}
