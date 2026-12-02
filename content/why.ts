@@ -4,7 +4,6 @@ import {
   GraduationCap,
   HeartHandshake,
   LayoutDashboard,
-  Leaf,
   type LucideIcon,
   Radar,
   ShieldCheck,
@@ -173,12 +172,6 @@ export interface CsrInitiative {
 
 /** Corporate social responsibility - growth that gives back. */
 export const csrInitiatives: CsrInitiative[] = [
-  {
-    title: "A tree for every engagement",
-    description:
-      "For every new client engagement, we contribute to tree-planting initiatives that support a greener future.",
-    icon: Leaf,
-  },
   {
     title: "Developing local talent",
     description:

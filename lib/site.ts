@@ -1,6 +1,8 @@
 export const siteConfig = {
   name: "ZAH KPO",
   shortName: "ZAH KPO",
+  // Other ways people write the brand (Google site name / entity matching).
+  alternateNames: ["ZAHKPO", "zahkpo.com", "ZAH KPO Outsourcing"],
   legalName: "Zah Professional Services Private Limited",
   // Primary host is www.zahkpo.com. Canonicals, sitemap, robots, Open Graph and
   // schema all derive from this value; any trailing slash is stripped.
@@ -51,6 +53,8 @@ export const siteConfig = {
   ] as { platform: "LinkedIn" | "Facebook" | "Instagram" | "X"; url: string }[],
   // Company LinkedIn page URL, used
   // as the Organization's sameAs in schema (personal profiles go on each founder).
+  // Same company page, by its public name.
+  companyLinkedInVanity: "https://www.linkedin.com/company/zahkpo/",
   companyLinkedIn:
     process.env.NEXT_PUBLIC_COMPANY_LINKEDIN ??
     "https://www.linkedin.com/company/112570412/",

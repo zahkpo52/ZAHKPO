@@ -82,6 +82,7 @@ export function organizationSchema() {
     "@type": ["Organization", "ProfessionalService"],
     "@id": orgId,
     name: siteConfig.name,
+    alternateName: siteConfig.alternateNames,
     legalName: siteConfig.legalName,
     url: `${siteConfig.url}/`,
     logo: `${siteConfig.url}${siteConfig.logo}`,
@@ -199,7 +200,7 @@ export function organizationSchema() {
       url: `${siteConfig.url}/terms/#free-trial`,
       },
     ],
-    sameAs: [siteConfig.companyLinkedIn, siteConfig.googleBusinessProfile].filter(Boolean),
+    sameAs: [siteConfig.companyLinkedIn, siteConfig.companyLinkedInVanity, siteConfig.googleBusinessProfile].filter(Boolean),
   };
 }
 
@@ -223,6 +224,7 @@ export function websiteSchema() {
     "@type": "WebSite",
     "@id": `${siteConfig.url}/#website`,
     name: siteConfig.name,
+    alternateName: siteConfig.alternateNames,
     url: `${siteConfig.url}/`,
     inLanguage: "en-GB",
     publisher: { "@id": orgId },
