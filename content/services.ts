@@ -33,9 +33,9 @@ export const services: Service[] = [
     category: "Core Finance & Accounting",
     icon: ClipboardCheck,
     summary: "Statutory accounts to FRS 102 and FRS 105, reviewed and ready to file.",
-    metaTitle: "Outsourced Year-End Accounts for UK Firms",
+    metaTitle: "Year-End Accounts Outsourcing for UK Firms",
     metaDescription:
-      "FRS-compliant year-end accounts prepared by qualified accountants - working papers, draft accounts, iXBRL and filing support, delivered to deadline.",
+      "Year-end accounts outsourcing for UK accountancy firms: FRS 102 and FRS 105 accounts, working papers, iXBRL and filing support, reviewed and on time.",
     hero: {
       eyebrow: "Core Finance & Accounting",
       heading: "Year-end accounts, off your desk and on time",

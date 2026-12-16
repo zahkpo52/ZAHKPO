@@ -94,9 +94,9 @@ export const softwarePages: OfferingBase[] = [
     title: "Sage",
     icon: Cloud,
     summary: "Bookkeeping and VAT in Sage Accounting and Sage 50.",
-    metaTitle: "Sage Bookkeeping Outsourcing for UK Firms",
+    metaTitle: "Sage Bookkeepers for UK Accountancy Firms",
     metaDescription:
-      "Outsourced Sage bookkeeping for UK accountancy firms: reconciliations, VAT returns and month-end in Sage Accounting and Sage 50, reviewed before delivery.",
+      "Outsourced Sage bookkeepers for UK accountancy firms: reconciliations, VAT returns and month-end in Sage Accounting and Sage 50, reviewed before delivery.",
     hero: {
       eyebrow: "Sage outsourcing",
       heading: "Outsourced Sage bookkeeping for UK accountancy firms",
@@ -135,9 +135,9 @@ export const softwarePages: OfferingBase[] = [
     title: "FreeAgent",
     icon: Cloud,
     summary: "Bookkeeping, VAT and Self Assessment support for FreeAgent clients.",
-    metaTitle: "FreeAgent Bookkeeping Outsourcing UK",
+    metaTitle: "FreeAgent Bookkeepers for UK Accountancy Firms",
     metaDescription:
-      "Outsourced FreeAgent bookkeeping for UK accountancy firms: bank explanations, VAT, Self Assessment and MTD for Income Tax support for sole traders.",
+      "Outsourced FreeAgent bookkeepers for UK accountancy firms: bank explanations, VAT, Self Assessment and MTD for Income Tax support for sole-trader clients.",
     hero: {
       eyebrow: "FreeAgent outsourcing",
       heading: "Outsourced FreeAgent bookkeeping for UK firms",
