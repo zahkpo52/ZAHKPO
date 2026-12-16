@@ -18,6 +18,8 @@ import VatPenalties, { meta as vatPenaltiesMeta } from "./vat-penalties-late-ret
 import AiRole, { meta as aiRoleMeta } from "./role-of-zah-in-ai-driven-accounting";
 import PaymentsOnAccount, { meta as poaMeta } from "./self-assessment-payments-on-account";
 import FlatRate, { meta as flatRateMeta } from "./vat-flat-rate-scheme-limited-cost-test";
+import StaffParty, { meta as staffPartyMeta } from "./staff-christmas-party-tax-exemption";
+import CashAccounting, { meta as cashAccountingMeta } from "./vat-cash-accounting-scheme-explained";
 
 export interface BlogPost {
   meta: BlogMeta;
@@ -42,6 +44,8 @@ export const posts: BlogPost[] = [
   { meta: aiRoleMeta, Body: AiRole },
   { meta: poaMeta, Body: PaymentsOnAccount },
   { meta: flatRateMeta, Body: FlatRate },
+  { meta: staffPartyMeta, Body: StaffParty },
+  { meta: cashAccountingMeta, Body: CashAccounting },
 ].sort((a, b) => b.meta.date.localeCompare(a.meta.date));
 
 export function getPost(slug: string): BlogPost | undefined {
