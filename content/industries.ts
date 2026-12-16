@@ -46,9 +46,9 @@ export const industries: Industry[] = [
   {
     slug: "restaurants-hospitality",
     name: "Restaurants and takeaways",
-    metaTitle: "Outsourced Bookkeeping for Restaurants, Cafés and Takeaways",
+    metaTitle: "Restaurant Bookkeeping and Payroll for UK Practices",
     metaDescription:
-      "Daily takings, card and delivery-app payouts, tips and VAT for hospitality clients - outsourced bookkeeping and VAT support for UK accountancy practices.",
+      "Restaurant bookkeeping and payroll services for UK accountancy practices: daily takings, card and delivery-app payouts, tips, staff payroll and VAT.",
     heading: "Restaurant and takeaway books that actually reconcile",
     intro:
       "Hospitality clients mean daily takings, card machines, delivery apps, cash and tips - and VAT that depends on what was sold and how. We untangle it every month so the year-end is not a rescue job.",

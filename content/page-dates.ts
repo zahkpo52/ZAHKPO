@@ -19,6 +19,10 @@ export const pageDates: Record<string, string> = {
   "/careers": SITE_CONTENT_DATE,
   "/contact": SITE_CONTENT_DATE,
   "/privacy": "2026-11-13",
+  "/industries/restaurants-hospitality": "2026-12-16",
+  "/software/sage": "2026-12-16",
+  "/software/freeagent": "2026-12-16",
+  "/services/year-end-accounts": "2026-12-16",
 };
 
 export function lastModifiedFor(path: string): string {
