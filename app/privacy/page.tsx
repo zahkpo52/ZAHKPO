@@ -135,6 +135,33 @@ export default function PrivacyPage() {
               required. You can unsubscribe at any time.
             </p>
 
+            <h3>Business contacts and prospective clients</h3>
+            <p>
+              We contact UK accountancy practices about services that may be useful to them. To do this, we
+              collect business contact details (name, job title, firm name, business email address, business
+              phone number and the firm&apos;s public profile) from publicly available sources, such as Companies
+              House, a firm&apos;s own website and professional profiles. We do not buy contact lists.
+            </p>
+            <p>
+              We use this information on the basis of our legitimate interests in telling businesses about
+              relevant services. We only send marketing emails to limited companies and limited liability
+              partnerships, and every email explains who we are and how to stop hearing from us.
+            </p>
+            <p>
+              You can ask us to stop contacting you at any time by replying &ldquo;no thanks&rdquo; to any email or
+              by writing to <a href="mailto:info@zahkpo.com">info@zahkpo.com</a>. We will then keep only the minimum
+              details needed to make sure we do not contact you again. We keep prospect details for no longer than
+              12 months without a response, and then delete them.
+            </p>
+            <p>
+              You have the rights described in this notice, including the right to object to marketing and to
+              complain to the Information Commissioner&apos;s Office (
+              <a href="https://ico.org.uk/make-a-complaint/" rel="noreferrer" target="_blank">
+                ico.org.uk
+              </a>
+              ).
+            </p>
+
             <h2>12. Children</h2>
             <p>
               Our website is intended for business users. We do not knowingly collect personal information from
