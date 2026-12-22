@@ -214,3 +214,11 @@
 .wp .form-card .fc-body{padding:22px}
 @media (max-width:900px){.wp .ranges,.wp .contact-grid{grid-template-columns:1fr}}
 .wp .start.single-cta{grid-template-columns:1fr;text-align:left}
+/* F16: on phones, show Nexus screens at a readable size and let them scroll sideways */
+@media (max-width:640px){
+  .wp .shot:not(.small){overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .wp .shot:not(.small) img{width:760px;max-width:none}
+  .wp .shot:not(.small) .bar{position:sticky;left:0}
+  .wp .shot:not(.small) .bar span::after{content:" · swipe to see more";color:#80590b}
+  .wp .shot.small{width:100%;margin:16px 0 0}
+}

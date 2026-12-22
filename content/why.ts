@@ -23,7 +23,7 @@ export interface Differentiator {
   linkLabel: string;
 }
 
-/** "Why ZAH" - what a practice gets from its ZAH practice operations team. */
+/** "Why ZAH" - what a practice gets from its ZAH finance operations team. */
 export const whyDifferentiators: Differentiator[] = [
   {
     title: "You see every job in ZAH Nexus",
@@ -111,7 +111,7 @@ export const whyDifferentiators: Differentiator[] = [
   },
 ];
 
-/** Typical outsourcing vs ZAH practice operations. */
+/** Typical outsourcing vs ZAH finance operations. */
 export const whyCompare: [string, string][] = [
   ["Send work, wait, hope it comes back", "We run your compliance workflow end to end"],
   ["A black box - no idea where a job is", "Every job, review point and deadline live in ZAH Nexus"],
