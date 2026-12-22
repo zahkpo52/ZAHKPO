@@ -165,3 +165,11 @@
 .wp .glance dt{font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#96690f}
 .wp .glance dd{margin:4px 0 0;font-size:15.5px;color:#16253b}
 @media (max-width:900px){.wp .about-office,.wp .glance{grid-template-columns:1fr}}
+.wp .hero.single{grid-template-columns:1fr;max-width:860px}
+.wp .models{grid-template-columns:repeat(3,1fr)}
+.wp .w h3{margin:6px 0 8px;font-size:23px;font-weight:600}
+.wp .w p{margin:0;color:#3a4a60;font-size:15.5px}
+.wp .ticks{list-style:none;margin:14px 0 0;padding:0;font-size:14.5px;color:#16253b}
+.wp .ticks li{padding:3px 0}.wp .ticks li::before{content:"✓ ";color:#1e7a45;font-weight:800}
+.wp .ready{grid-template-columns:.8fr 1.2fr;align-items:start}
+@media (max-width:900px){.wp .models,.wp .ready{grid-template-columns:1fr}}
