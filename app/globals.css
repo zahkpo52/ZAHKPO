@@ -10,13 +10,14 @@
   --brand-navy: #031833;
   --brand-gold: #e5b84a;
 
-  --background: #ffffff;
-  --surface: #f5f6f8;
-  --surface-2: #eceff3;
-  --foreground: #0b1f3a;
-  --muted: #f5f6f8;
-  --muted-foreground: #4f5d72;
-  --border: #e1e5eb;
+  /* "Working Paper" look (Dec 2026): warm paper background, ruled borders */
+  --background: #f6f3ea;
+  --surface: #fffdf7;
+  --surface-2: #f1efe6;
+  --foreground: #16253b;
+  --muted: #f1efe6;
+  --muted-foreground: #3a4a60;
+  --border: #d9d3c2;
   --input: #cfd6df;
   --card: #ffffff;
   --card-foreground: #0b1f3a;
@@ -31,7 +32,7 @@
   --warning: #b45309;
   --danger: #dc2626;
 
-  --radius: 0.75rem;
+  --radius: 0.375rem;
 }
 
 /* Navy bands: navbar, heroes, call-to-action, footer, ZAH Nexus showcase */
