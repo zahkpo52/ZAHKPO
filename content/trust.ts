@@ -81,6 +81,7 @@ export const securityGroups: { title: string; items: string[] }[] = [
       "Business Microsoft 365 with SPF, DKIM and DMARC on our domain",
       "Anti-phishing and malware filtering on all mail",
       "File sharing limited to named people, with expiring links",
+      "Audit logs and backups kept for at least 180 days",
     ],
   },
   {

@@ -121,7 +121,7 @@ export default function HomePage() {
     <div className="wp">
       <JsonLd data={[faqSchema(homeFaqs)]} />
 
-      <Link href={TRIAL_HREF} className="offer">
+      <Link href="/free-trial" className="offer">
         New to ZAH? <b>Your first 3 jobs are free</b>, across any of our services.{" "}
         <u>Claim your 3 free jobs →</u>
       </Link>

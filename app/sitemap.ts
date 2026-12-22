@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/free-tools",
     "/in-house-cost-calculator",
     "/pricing-calculator",
+    "/free-trial",
     "/sample-working-papers",
     "/terms",
     "/accessibility",
