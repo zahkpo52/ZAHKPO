@@ -94,7 +94,7 @@ export default function CaseStudyPage() {
             <h2 className="serif">The situation</h2>
             <span className="r mono">Before ZAH</span>
           </div>
-          <ul className="ticks" style={{ fontSize: 16.5 }}>
+          <ul style={{ margin: 0, paddingLeft: 22, fontSize: 16.5, lineHeight: 1.8, color: "#16253b", listStyle: "disc" }}>
             {situation.map((s) => (
               <li key={s}>{s}</li>
             ))}

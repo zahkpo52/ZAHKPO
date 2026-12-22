@@ -216,9 +216,11 @@
 .wp .start.single-cta{grid-template-columns:1fr;text-align:left}
 /* F16: on phones, show Nexus screens at a readable size and let them scroll sideways */
 @media (max-width:640px){
-  .wp .shot:not(.small){overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .wp .shot:not(.small){overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;max-width:calc(100vw - 40px);min-width:0}
   .wp .shot:not(.small) img{width:760px;max-width:none}
   .wp .shot:not(.small) .bar{position:sticky;left:0}
   .wp .shot:not(.small) .bar span::after{content:" · swipe to see more";color:#80590b}
   .wp .shot.small{width:100%;margin:16px 0 0}
 }
+/* keep grid children from growing past the screen on phones */
+@media (max-width:900px){.wp .nx > *,.wp .nxg > *,.wp .nx .c > *{min-width:0}}
