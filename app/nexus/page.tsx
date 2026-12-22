@@ -1,40 +1,24 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowRight,
-  BadgeCheck,
-  CalendarCheck,
-  CalendarClock,
-  ClipboardList,
-  ListChecks,
-  MessageSquareText,
-  NotebookPen,
-  TrendingUp,
-  UserCheck,
-  Workflow,
-} from "lucide-react";
 
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Container, Section, SectionHeading } from "@/components/ui/section";
-import { Reveal, Stagger, StaggerItem } from "@/components/motion";
-import { PageHero } from "@/components/marketing/page-hero";
+import "../home-paper.css";
 import { FaqAccordion } from "@/components/marketing/faq-section";
-import { CTASection } from "@/components/marketing/cta-section";
-import { IconTile } from "@/components/marketing/icon-tile";
-import { NexusBridge, NexusMock } from "@/components/marketing/nexus";
+import { NexusBridge } from "@/components/marketing/nexus";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "ZAH Nexus - One Workspace for Your UK Team and Ours",
   description:
-    "ZAH Nexus is our in-house workflow platform. UK accountancy firms see every outsourced job, checklist, review point and deadline in one shared workspace.",
+    "ZAH Nexus is our in-house workflow platform. UK accountancy practices see every job, checklist, review point and deadline in one workspace. Real screens inside.",
   path: "/nexus",
   keywords: ["outsourced accounting workflow", "accounting outsourcing portal", "offshore accounting team visibility"],
 });
 
 const crumbs = [{ label: "Home", href: "/" }, { label: "ZAH Nexus" }];
+
+const TRIAL_HREF = "/contact?offer=free-trial";
 
 const gaps = [
   {
@@ -56,19 +40,19 @@ const gaps = [
 ];
 
 const features = [
-  { icon: Workflow, title: "Live job status", text: "Each job moves through the same tracked stages, so your UK team always knows what is being prepared, what is in review and what is ready." },
-  { icon: ListChecks, title: "A checklist for every service", text: "VAT, bookkeeping, year-end and Self Assessment each have a short checklist. A job cannot go to review until it is complete." },
-  { icon: BadgeCheck, title: "Two levels of review", text: "Work is prepared, then checked by a ZAH reviewer, before it reaches your team for final review." },
-  { icon: MessageSquareText, title: "Review points in one place", text: "Raise a point on the job. We reply with workings - clarifications are answered, genuine mistakes are acknowledged and fixed." },
-  { icon: CalendarClock, title: "Deadlines tracked for you", text: "Every client's VAT quarters, year-end and tax deadlines sit on one calendar, with work scheduled ahead of the due date." },
-  { icon: UserCheck, title: "Clear ownership", text: "A named preparer and reviewer on every job, so you always know who to speak to." },
-  { icon: NotebookPen, title: "Call notes become tasks", text: "Action points from our catch-up calls are recorded and turned into tasks, so what we agree actually gets done." },
-  { icon: TrendingUp, title: "Lessons carry forward", text: "Feedback is kept against each client, so quality improves period after period rather than starting from scratch." },
+  { title: "Live job status", text: "Each job moves through the same tracked stages, so your UK team always knows what is being prepared, what is in review and what is ready." },
+  { title: "A checklist for every service", text: "VAT, bookkeeping, year-end and Self Assessment each have a short checklist. A job cannot go to review until it is complete." },
+  { title: "Two levels of review", text: "Work is prepared, then checked by a ZAH reviewer, before it reaches your team for final review." },
+  { title: "Review points in one place", text: "Raise a point on the job. We reply with workings - clarifications are answered, genuine mistakes are acknowledged and fixed." },
+  { title: "Deadlines tracked for you", text: "Every client's VAT quarters, year-end and tax deadlines sit on one calendar, with work scheduled ahead of the due date." },
+  { title: "Clear ownership", text: "A named preparer and reviewer on every job, so you always know who to speak to." },
+  { title: "Call notes become tasks", text: "Action points from our catch-up calls are recorded and turned into tasks, so what we agree actually gets done." },
+  { title: "Lessons carry forward", text: "Feedback is kept against each client, so quality improves period after period rather than starting from scratch." },
 ];
 
 const flow = [
   { title: "You send the work", text: "Records arrive in your software or portal as usual. We log the job in Nexus with its deadline." },
-  { title: "We prepare", text: "A named accountant works through the service checklist inside your accounting software." },
+  { title: "We prepare", text: "A named ZAH team member works through the service checklist inside your accounting software." },
   { title: "We review", text: "A ZAH reviewer checks the work and clears any points before it leaves us." },
   { title: "Your team reviews", text: "Your UK team sees the job in Nexus, reviews it and raises any review points." },
   { title: "Close and file", text: "Points are answered and closed. You approve and file from your own software." },
@@ -83,143 +67,211 @@ const faqs = [
 
 export default function NexusPage() {
   return (
-    <>
+    <div className="wp">
       <JsonLd data={[breadcrumbSchema(crumbs), faqSchema(faqs)]} />
-      <PageHero
-        eyebrow="ZAH Nexus"
-        title="One workspace for your UK team and ours"
-        description="Distance is the biggest worry with offshore support. ZAH Nexus, our in-house workflow platform, closes that gap - every job, checklist, review point and deadline visible to both teams."
-        crumbs={crumbs}
-      >
-        <Button asChild size="lg">
-          <Link href="/contact">
-            <CalendarCheck className="size-4" aria-hidden="true" />
-            See it on a discovery call
-          </Link>
-        </Button>
-      </PageHero>
 
-      <section className="theme-navy relative overflow-hidden bg-[#031833] pb-20 pt-4 md:pb-28">
-        <div aria-hidden="true" className="absolute inset-0 bg-dotted opacity-40 mask-fade-b" />
-        <Container className="relative">
-          <div className="mx-auto max-w-4xl">
-            <NexusMock />
-            <p className="mt-4 text-center text-xs text-foreground/40">The ZAH Nexus VAT Hub - shown with sample client names</p>
+      <div className="c">
+        <nav aria-label="Breadcrumb" className="ref mono">
+          <span>
+            <Link href="/">Home</Link> / ZAH Nexus
+          </span>
+          <span>Ref: ZAH/NEXUS/01</span>
+          <span>Our in-house workflow platform</span>
+        </nav>
+        <div className="hero single">
+          <div>
+            <div className="eb">ZAH Nexus</div>
+            <h1 className="serif">One workspace for your UK team and ours.</h1>
+            <p className="sub">
+              Distance is the biggest worry with outside support. ZAH Nexus, the platform our team works
+              in every day, closes that gap: every job, checklist, review point and deadline in one place.
+            </p>
+            <div className="ctas">
+              <Link href={TRIAL_HREF} className="btn">
+                Test us on 3 free jobs
+              </Link>
+              <Link href="/contact" className="lnk">
+                See it on a call →
+              </Link>
+            </div>
           </div>
-        </Container>
+        </div>
+      </div>
+
+      {/* Real screens */}
+      <section id="screens" className="nx">
+        <div className="c">
+          <div className="sh">
+            <span className="l">A</span>
+            <h2 className="serif">The real screens</h2>
+            <span className="r mono">Names hidden for confidentiality</span>
+          </div>
+          <div className="screens">
+            <figure className="shot">
+              <div className="bar" aria-hidden="true">
+                <i />
+                <i />
+                <i />
+                <span>ZAH Nexus · Practice overview</span>
+              </div>
+              <Image
+                src="/images/nexus/nexus-dashboard.webp"
+                alt="ZAH Nexus practice overview: work needing attention by service, with clients, deliverables and team capacity"
+                width={1600}
+                height={708}
+                sizes="(max-width: 900px) 100vw, 1100px"
+              />
+            </figure>
+            <figure className="shot">
+              <div className="bar" aria-hidden="true">
+                <i />
+                <i />
+                <i />
+                <span>ZAH Nexus · VAT Hub</span>
+              </div>
+              <Image
+                src="/images/nexus/nexus-vat-hub.webp"
+                alt="ZAH Nexus VAT Hub: active returns, overdue filings, deadlines and returns filed with HMRC"
+                width={1537}
+                height={802}
+                sizes="(max-width: 900px) 100vw, 1100px"
+              />
+            </figure>
+          </div>
+          <p className="illus">
+            Real ZAH Nexus screens. Practice and staff names are hidden to protect client confidentiality.
+          </p>
+        </div>
       </section>
 
-      <Section>
-        <Container>
-          <Reveal>
-            <SectionHeading
-              eyebrow="Why we built it"
-              title="Outsourcing fails on visibility, not on skill"
-              description="Most firms that give up on outsourcing do so because they could not see what was happening. We built ZAH Nexus around the questions UK partners ask us most."
-            />
-          </Reveal>
-          <Stagger className="mx-auto mt-12 grid max-w-5xl gap-5 md:grid-cols-2">
-            {gaps.map((g) => (
-              <StaggerItem key={g.worry} className="h-full">
-                <Card className="h-full p-7">
-                  <p className="text-lg font-medium italic text-foreground/60">{g.worry}</p>
-                  <p className="mt-4 flex items-start gap-2.5 text-foreground">
-                    <BadgeCheck className="mt-0.5 size-5 shrink-0 text-primary" aria-hidden="true" />
-                    {g.answer}
-                  </p>
-                </Card>
-              </StaggerItem>
+      {/* B – why */}
+      <section id="why">
+        <div className="c">
+          <div className="sh">
+            <span className="l">B</span>
+            <h2 className="serif">Outsourcing fails on visibility, not on skill</h2>
+            <span className="r mono">Built around what UK partners ask us</span>
+          </div>
+          <div className="wq">
+            {gaps.map((g, i) => (
+              <div key={g.worry} className="w">
+                <span className="id">N{i + 1}</span>
+                <p className="fear">{g.worry}</p>
+                <p className="ans">
+                  <b>In Nexus:</b> {g.answer}
+                </p>
+              </div>
             ))}
-          </Stagger>
-        </Container>
-      </Section>
+          </div>
+        </div>
+      </section>
 
-      <Section className="border-y border-border bg-surface">
-        <Container>
-          <Reveal>
-            <SectionHeading
-              eyebrow="The bridge"
-              title="Your practice and our delivery team, on the same page"
-            />
-          </Reveal>
-          <Reveal delay={0.05} className="mt-12">
-            <NexusBridge />
-          </Reveal>
-        </Container>
-      </Section>
+      {/* C – bridge */}
+      <section id="bridge" className="paperbg">
+        <div className="c">
+          <div className="sh">
+            <span className="l">C</span>
+            <h2 className="serif">Your practice and our team, on the same page</h2>
+          </div>
+          <NexusBridge />
+        </div>
+      </section>
 
-      <Section>
-        <Container>
-          <Reveal>
-            <SectionHeading
-              eyebrow="What it does"
-              title="Built around how UK accounting work actually flows"
-            />
-          </Reveal>
-          <Stagger className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {features.map((f) => (
-              <StaggerItem key={f.title} className="h-full">
-                <Card className="h-full p-6">
-                  <IconTile icon={f.icon} />
-                  <h3 className="mt-5 font-semibold text-foreground">{f.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.text}</p>
-                </Card>
-              </StaggerItem>
+      {/* D – features */}
+      <section id="features">
+        <div className="c">
+          <div className="sh">
+            <span className="l">D</span>
+            <h2 className="serif">What it does</h2>
+            <span className="r mono">Built around how UK accounting work flows</span>
+          </div>
+          <div className="svc four">
+            {features.map((f, i) => (
+              <div key={f.title} className="pr">
+                <span className="n">D{i + 1}</span>
+                <h3>{f.title}</h3>
+                <p>{f.text}</p>
+              </div>
             ))}
-          </Stagger>
-        </Container>
-      </Section>
+          </div>
+        </div>
+      </section>
 
-      <Section className="border-y border-border bg-surface">
-        <Container>
-          <Reveal>
-            <SectionHeading eyebrow="A job in Nexus" title="From your records to a filed return" />
-          </Reveal>
-          <Stagger className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
+      {/* E – flow */}
+      <section id="flow" className="paperbg">
+        <div className="c">
+          <div className="sh">
+            <span className="l">E</span>
+            <h2 className="serif">A job in Nexus, start to finish</h2>
+          </div>
+          <ol className="steps">
             {flow.map((s, i) => (
-              <StaggerItem key={s.title} className="h-full">
-                <div className="h-full bg-surface p-6">
-                  <span className="text-sm font-semibold tabular-nums text-primary">{String(i + 1).padStart(2, "0")}</span>
-                  <h3 className="mt-4 font-semibold text-foreground">{s.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.text}</p>
+              <li key={s.title}>
+                <span className="init">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <b>{s.title}</b>
+                  <p>{s.text}</p>
                 </div>
-              </StaggerItem>
+              </li>
             ))}
-          </Stagger>
-        </Container>
-      </Section>
+          </ol>
+          <p className="note">Nothing is filed by ZAH without your practice&apos;s approval.</p>
+        </div>
+      </section>
 
-      <Section>
-        <Container className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-          <Reveal>
-            <SectionHeading
-              align="left"
-              eyebrow="FAQ"
-              title="Questions about ZAH Nexus"
-              description="Want to see it in action? We will walk you through it on a discovery call."
-            />
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button asChild variant="secondary">
-                <Link href="/how-we-work">
-                  <ClipboardList className="size-4" aria-hidden="true" />
-                  How we work
+      {/* F – FAQ */}
+      <section id="faq">
+        <div className="c faqwrap">
+          <div className="sh">
+            <span className="l">F</span>
+            <h2 className="serif">Questions about ZAH Nexus</h2>
+          </div>
+          <FaqAccordion items={faqs} idPrefix="nexus" />
+          <p className="more">
+            <Link href="/how-we-work" className="lnk">
+              How we work →
+            </Link>{" "}
+            ·{" "}
+            <Link href="/security" className="lnk">
+              Security and data →
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <section id="start" className="startsec">
+        <div className="c">
+          <div className="start">
+            <div>
+              <div className="lab">Start here</div>
+              <div className="bignum">3</div>
+              <h2 className="serif">jobs, free. See Nexus on your own work.</h2>
+              <p style={{ color: "#3a4a60" }}>
+                Any three jobs, across any of our services, tracked in ZAH Nexus from day one.
+              </p>
+              <div className="ctas">
+                <Link href={TRIAL_HREF} className="btn">
+                  Test us on 3 free jobs
                 </Link>
-              </Button>
-              <Button asChild variant="secondary">
-                <Link href="/security">
-                  Security &amp; quality
-                  <ArrowRight className="size-4" aria-hidden="true" />
+                <Link href="/contact" className="lnk">
+                  Book a call →
                 </Link>
-              </Button>
+              </div>
             </div>
-          </Reveal>
-          <Reveal delay={0.05}>
-            <FaqAccordion items={faqs} idPrefix="nexus" />
-          </Reveal>
-        </Container>
-      </Section>
-
-      <CTASection />
-    </>
+            <div className="st3">
+              <div>
+                <b>1. A short call</b>Your software, your templates, what is piling up.
+              </div>
+              <div>
+                <b>2. Secure set-up</b>DPA signed, access agreed.
+              </div>
+              <div>
+                <b>3. Three jobs, reviewed</b>Delivered through the same trail as every paid job.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
   );
 }
