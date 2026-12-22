@@ -173,3 +173,9 @@
 .wp .ticks li{padding:3px 0}.wp .ticks li::before{content:"✓ ";color:#1e7a45;font-weight:800}
 .wp .ready{grid-template-columns:.8fr 1.2fr;align-items:start}
 @media (max-width:900px){.wp .models,.wp .ready{grid-template-columns:1fr}}
+.wp .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:460px}
+.wp .gallery .g{margin:0;background:#fff;padding:10px 10px 30px;position:relative;box-shadow:0 14px 34px rgba(22,37,59,.14)}
+.wp .gallery .g.tall{grid-row:1/3}
+.wp .gallery .gi{position:relative;width:100%;height:100%;overflow:hidden}
+.wp .gallery figcaption{position:absolute;left:12px;bottom:8px;font-size:12px;color:#55657a}
+@media (max-width:900px){.wp .gallery{height:auto;grid-template-columns:1fr}.wp .gallery .gi{aspect-ratio:4/3;height:auto}}
