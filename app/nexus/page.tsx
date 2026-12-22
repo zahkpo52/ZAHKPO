@@ -9,7 +9,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "ZAH Nexus - One Workspace for Your UK Team and Ours",
+  title: "ZAH Nexus: One Workspace for Your Team and Ours",
   description:
     "ZAH Nexus is our in-house workflow platform. UK accountancy practices see every job, checklist, review point and deadline in one workspace. Real screens inside.",
   path: "/nexus",

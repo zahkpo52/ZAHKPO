@@ -7,9 +7,9 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Outsourced Accounting Pricing Calculator for UK Practices",
+  title: "Outsourced Accounting Pricing Calculator",
   description:
-    "Estimate what outsourcing bookkeeping, VAT, year-end accounts, Self Assessment and payroll to ZAH KPO could cost your UK practice. Indicative ranges, senior review included, first 3 jobs free.",
+    "Estimate what outsourcing bookkeeping, VAT, year-end, Self Assessment and payroll to ZAH could cost your practice. Senior review included, first 3 jobs free.",
   path: "/pricing-calculator",
   keywords: ["outsourced accounting pricing UK", "outsourced bookkeeping cost for accountants", "offshore accounting price per hour", "white label accounting pricing UK"],
 });

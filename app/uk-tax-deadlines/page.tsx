@@ -12,7 +12,7 @@ import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "UK Tax Deadline Calculator and Calendar 2026/27",
   description:
-    "Free UK tax deadline calculator: enter a year-end for Companies House, CT600 and corporation tax dates, plus a live countdown to Self Assessment, MTD, VAT, payroll and CIS deadlines.",
+    "Free UK tax deadline calculator: enter a year-end for Companies House and CT600 dates, plus countdowns to Self Assessment, MTD, VAT, payroll and CIS.",
   path: "/uk-tax-deadlines",
   keywords: ["UK tax deadline calculator", "tax deadline calculator UK", "UK tax deadlines 2026/27", "UK tax deadlines", "MTD for Income Tax deadlines", "corporation tax deadline calculator", "Companies House accounts deadline"],
 });

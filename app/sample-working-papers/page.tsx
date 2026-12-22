@@ -9,9 +9,9 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Sample Accounting Working Papers - VAT, Bank Rec, Year-End",
+  title: "Sample Working Papers: VAT, Bank Rec, Year-End",
   description:
-    "Download sample working papers from ZAH KPO: a VAT return working paper, a bank reconciliation and a year-end lead schedule, with review points and sign-off. Fictional client, real format.",
+    "Sample working papers from ZAH KPO: a VAT return, a bank reconciliation and a year-end lead schedule, with review points and sign-off. Fictional client.",
   path: "/sample-working-papers",
   keywords: ["sample working papers accounting", "VAT return working paper template", "bank reconciliation template UK", "year end lead schedule template"],
 });

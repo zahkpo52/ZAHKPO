@@ -92,24 +92,24 @@ gtag('config', '${GA_ID}', { anonymize_ip: true });`}
       {ready && open ? (
         <section
           aria-label="Cookie preferences"
-          className="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-xl rounded-2xl border border-border bg-surface p-5 text-sm text-muted-foreground shadow-[0_20px_60px_-20px_rgba(0,0,0,0.6)] sm:left-auto sm:right-6 sm:mx-0"
+          className="fixed inset-x-0 bottom-0 z-[60] border-t border-border bg-surface/95 px-4 py-3 text-[13px] text-muted-foreground shadow-[0_-10px_30px_-20px_rgba(0,0,0,0.5)] backdrop-blur sm:py-2.5"
         >
-          <p className="font-semibold text-foreground">Cookies on zahkpo.com</p>
-          <p className="mt-2 leading-relaxed">
-            We use optional cookies for Google Analytics and our website chat, to understand how the
-            site is used. They only load if you accept. See our{" "}
-            <Link href="/privacy" className="underline underline-offset-2 hover:text-primary">
-              privacy policy
-            </Link>
-            .
-          </p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <Button type="button" onClick={() => decide("accepted")} className="min-h-11">
-              Accept optional cookies
-            </Button>
-            <Button type="button" variant="outline" onClick={() => decide("rejected")} className="min-h-11">
-              Reject
-            </Button>
+          <div className="mx-auto flex max-w-6xl flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+            <p className="leading-snug">
+              <span className="font-semibold text-foreground">Cookies:</span> optional analytics and chat cookies load
+              only if you accept.{" "}
+              <Link href="/privacy" className="underline underline-offset-2 hover:text-primary">
+                Privacy policy
+              </Link>
+            </p>
+            <div className="flex shrink-0 gap-2">
+              <Button type="button" size="sm" onClick={() => decide("accepted")} className="min-h-10 flex-1 sm:flex-none">
+                Accept
+              </Button>
+              <Button type="button" size="sm" variant="outline" onClick={() => decide("rejected")} className="min-h-10 flex-1 sm:flex-none">
+                Reject
+              </Button>
+            </div>
           </div>
         </section>
       ) : null}

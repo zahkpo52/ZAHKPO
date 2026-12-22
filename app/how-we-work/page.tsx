@@ -9,7 +9,7 @@ import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "How Outsourcing With ZAH Works",
   description:
-    "How UK practices work with ZAH: a short call, secure set-up, 3 free jobs, then reviewed delivery in your software. Pay per hour, per job or with a dedicated team.",
+    "How UK practices work with ZAH: a short call, secure set-up, 3 free jobs, then reviewed work in your software. Per hour, per job or a dedicated team.",
   path: "/how-we-work",
   keywords: ["how accounting outsourcing works", "dedicated offshore accountant", "outsourcing engagement model"],
 });
