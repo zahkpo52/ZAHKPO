@@ -179,3 +179,20 @@
 .wp .gallery .gi{position:relative;width:100%;height:100%;overflow:hidden}
 .wp .gallery figcaption{position:absolute;left:12px;bottom:8px;font-size:12px;color:#55657a}
 @media (max-width:900px){.wp .gallery{height:auto;grid-template-columns:1fr}.wp .gallery .gi{aspect-ratio:4/3;height:auto}}
+.wp .jobsheet{background:#fff;border:1.5px solid #16253b;box-shadow:0 20px 50px rgba(22,37,59,.14);transform:rotate(1deg)}
+.wp .jobsheet .jh{display:flex;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1.5px solid #16253b;font-size:13px;background:#fffdf7}
+.wp .jobsheet ul{list-style:none;margin:0;padding:6px 18px}
+.wp .jobsheet li{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed #d6dae0;font-size:15.5px}
+.wp .jobsheet .bx{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border:1.5px solid #1e7a45;color:#1e7a45;font-weight:800;font-size:13px}
+.wp .jobsheet .jf{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 18px;font-size:12px;color:#55657a;border-top:1.5px solid #16253b}
+.wp .jobsheet .jf .you{color:#1e7a45;font-weight:700}
+.wp .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.wp .steps li{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #d9d3c2;padding:16px 20px}
+.wp .steps b{font-family:var(--font-serif);font-size:19px;font-weight:600}
+.wp .steps p{margin:4px 0 0;color:#3a4a60;font-size:15.5px}
+.wp .svc.four{grid-template-columns:repeat(4,1fr)}
+.wp .card-link{display:block;text-decoration:none}
+.wp .card-link .lnk{display:inline-block;margin-top:14px;font-size:15px}
+.wp .card-link:hover{border-color:#16253b}
+.wp .card-link.gold{background:#fff4d6;border-color:#e5b84a}
+@media (max-width:900px){.wp .svc.four{grid-template-columns:1fr}.wp .jobsheet{transform:none}}

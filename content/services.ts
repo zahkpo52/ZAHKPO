@@ -54,7 +54,7 @@ export const services: Service[] = [
       { title: "Review", description: "We check income, expenses and control accounts against your records." },
       { title: "Prepare", description: "Working papers and reconciliations are built and adjusting entries posted." },
       { title: "Draft", description: "We generate statutory accounts and a tagged iXBRL file." },
-      { title: "Two-level QA", description: "Every set passes a preparer and an independent reviewer." },
+      { title: "Two-level QA", description: "Every set is prepared, then checked by a senior reviewer." },
       { title: "Finalise & file", description: "Approved accounts are filed with Companies House and HMRC on time." },
     ],
     benefits: [
@@ -68,7 +68,7 @@ export const services: Service[] = [
       { question: "Do you work in our software?", answer: "Yes. We work inside your existing systems and templates so the output matches your house style and slots straight into your workflow." },
       { question: "Can you handle filing as well as preparation?", answer: "We can prepare drafts for your review and, once approved, support or complete the Companies House and HMRC submissions." },
       { question: "How does outsourcing year-end accounts work?", answer: "You share the records or give us access to the client file, we prepare the trial balance, working papers, adjustments and draft statutory accounts, and you review and approve before anything is filed. Queries come back to you in one consolidated list rather than piecemeal." },
-      { question: "Who reviews the accounts before they come back to us?", answer: "Every set is prepared by one accountant and checked by an independent reviewer before it reaches you, so you receive reviewed drafts rather than a first attempt." },
+      { question: "Who reviews the accounts before they come back to us?", answer: "Every set is prepared by a ZAH team member and checked by a senior reviewer before it reaches you, so you receive reviewed drafts rather than a first attempt." },
     ],
     related: ["management-accounts", "bookkeeping", "ixbrl-tagging"],
   },
@@ -200,7 +200,7 @@ export const services: Service[] = [
     title: "CIS Returns",
     category: "Compliance",
     icon: HardHat,
-    summary: "Construction Industry Scheme returns, accurate and penalty-free.",
+    summary: "Construction Industry Scheme returns, prepared accurately and on time.",
     metaTitle: "Outsourced CIS Returns for UK Accountants",
     metaDescription:
       "Monthly CIS returns for your contractor clients: deduction calculations, subcontractor verification and HMRC-ready submissions.",
@@ -208,7 +208,7 @@ export const services: Service[] = [
       eyebrow: "Compliance",
       heading: "CIS compliance without the monthly stress",
       subheading:
-        "Monthly CIS returns calculated, verified and submitted in line with HMRC rules - so contractors stay compliant and penalty-free.",
+        "Monthly CIS returns calculated, verified and submitted in line with HMRC rules - so contractors stay compliant and on time.",
     },
     deliverables: [
       { title: "Monthly CIS calculations", description: "Deductions worked out accurately for every subcontractor." },
@@ -521,7 +521,7 @@ export const services: Service[] = [
     ],
     faqs: [
       { question: "Is this a fully outsourced CFO?", answer: "It's flexible - from periodic advisory and reporting through to a virtual CFO acting as an ongoing senior financial partner for your client." },
-      { question: "Can you build dashboards in our tools?", answer: "Yes. We build KPI dashboards and reports using Power BI, Excel and Power Query, tailored to the metrics each client cares about." },
+      { question: "Can you build dashboards in our tools?", answer: "Yes. We build KPI dashboards and reports in Excel, tailored to the metrics each client cares about." },
       { question: "Is this support for us or for our clients?", answer: "Both. We can work behind the scenes so your firm offers CFO-level support under its own name, or work alongside your partners on client forecasts, KPIs and board reporting." },
     ],
     related: ["management-accounts", "year-end-accounts", "audit-support"],

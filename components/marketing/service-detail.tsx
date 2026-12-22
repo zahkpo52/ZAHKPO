@@ -1,20 +1,9 @@
 import Link from "next/link";
-import { ArrowRight, MessageCircle, type LucideIcon } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Container, Section, SectionHeading } from "@/components/ui/section";
-import { Reveal, Stagger, StaggerItem } from "@/components/motion";
-import { siteConfig } from "@/lib/site";
+import "@/app/home-paper.css";
 import type { OfferingBase } from "@/types/content";
-import { HOURLY, fmtRange, servicePrices } from "@/content/pricing";
-import { PageHero } from "./page-hero";
-import { DeliverablesGrid } from "./deliverables-grid";
-import { ProcessTimeline } from "./process-timeline";
 import { FaqAccordion } from "./faq-section";
-import { OfferingCard } from "./offering-card";
-import { CTASection } from "./cta-section";
-import { IconTile } from "./icon-tile";
 import type { Crumb } from "./breadcrumb";
 
 export interface ReadingItem {
@@ -30,6 +19,8 @@ export interface RelatedItem {
   icon: LucideIcon;
 }
 
+const TRIAL_HREF = "/contact?offer=free-trial";
+
 export function ServiceDetail({
   offering,
   crumbs,
@@ -41,188 +32,231 @@ export function ServiceDetail({
   related: RelatedItem[];
   reading?: ReadingItem[];
 }) {
-  const price = servicePrices[offering.slug];
+  const code = offering.slug.toUpperCase().replace(/-/g, "");
   return (
-    <>
-      <PageHero
-        eyebrow={offering.hero.eyebrow}
-        title={offering.hero.heading}
-        description={offering.hero.subheading}
-        crumbs={crumbs}
-        image={{ src: "/images/corporate-meeting.jpg" }}
-      >
-        <Button asChild size="lg">
-          <Link href="/contact">
-            Book a Discovery Call
-            <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
-        </Button>
-        <Button asChild size="lg" variant="outline">
-          <a href={`https://wa.me/${siteConfig.contact.ukOffice.phoneHref.replace("+", "")}`} target="_blank" rel="noopener noreferrer">
-            <MessageCircle className="size-4" aria-hidden="true" />
-            WhatsApp us
-          </a>
-        </Button>
-      </PageHero>
-
-      <Section>
-        <Container>
-          <Reveal>
-            <SectionHeading
-              align="left"
-              eyebrow="What we handle"
-              title={`Everything in ${offering.title}, covered`}
-              description="A clear scope of work, delivered to a dependable standard every time."
-            />
-          </Reveal>
-          <Reveal delay={0.05} className="mt-10">
-            <DeliverablesGrid items={offering.deliverables} />
-          </Reveal>
-        </Container>
-      </Section>
-
-      {offering.process?.length ? (
-        <Section className="border-y border-border bg-surface">
-          <Container>
-            <div className="grid gap-12 lg:grid-cols-[1fr_1.25fr] lg:gap-16">
-              <Reveal>
-                <SectionHeading
-                  align="left"
-                  eyebrow="How it works"
-                  title="A simple, predictable process"
-                  description="From handover to delivery, you always know exactly where things stand."
-                />
-              </Reveal>
-              <Reveal delay={0.05}>
-                <ProcessTimeline steps={offering.process} />
-              </Reveal>
-            </div>
-          </Container>
-        </Section>
-      ) : null}
-
-      <Section>
-        <Container>
-          <Reveal>
-            <SectionHeading eyebrow="Why ZAH " title="Built to make your practice stronger" />
-          </Reveal>
-          <Stagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {offering.benefits.map((b) => (
-              <StaggerItem key={b.title}>
-                <Card className="h-full p-6">
-                  <IconTile icon={b.icon} />
-                  <h3 className="mt-4 font-semibold text-foreground">{b.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{b.description}</p>
-                </Card>
-              </StaggerItem>
+    <div className="wp">
+      <div className="c">
+        <nav aria-label="Breadcrumb" className="ref mono">
+          <span>
+            {crumbs.map((c, i) => (
+              <span key={c.label}>
+                {i > 0 ? " / " : ""}
+                {c.href ? <Link href={c.href}>{c.label}</Link> : c.label}
+              </span>
             ))}
-          </Stagger>
-        </Container>
-      </Section>
+          </span>
+          <span>Ref: ZAH/SVC/{code.slice(0, 10)}</span>
+          <span>Prepared: ZAH team · Reviewed: senior reviewer · Approved: you</span>
+        </nav>
 
-      {offering.faqs?.length ? (
-        <Section className="border-t border-border bg-surface">
-          <Container>
-            <div className="mx-auto max-w-3xl">
-              <Reveal>
-                <SectionHeading eyebrow="FAQ" title="Common questions" />
-              </Reveal>
-              <Reveal delay={0.05} className="mt-8">
-                <FaqAccordion items={offering.faqs} idPrefix={offering.slug} />
-              </Reveal>
+        <div className="hero">
+          <div>
+            <div className="eb">{offering.hero.eyebrow}</div>
+            <h1 className="serif">{offering.hero.heading}</h1>
+            <p className="sub">{offering.hero.subheading}</p>
+            <div className="ctas">
+              <Link href={TRIAL_HREF} className="btn">
+                Test us on 3 free jobs
+              </Link>
+              <Link href="/contact" className="lnk">
+                Book a call →
+              </Link>
             </div>
-          </Container>
-        </Section>
-      ) : null}
-
-      {reading.length ? (
-        <Section className="border-t border-border">
-          <Container>
-            <Reveal>
-              <SectionHeading align="left" eyebrow="Guides" title="Further reading" />
-            </Reveal>
-            <ul className="mt-8 grid gap-4 md:grid-cols-3">
-              {reading.map((r) => (
-                <li key={r.href}>
-                  <Link
-                    href={r.href}
-                    className="group block h-full rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
-                  >
-                    <h3 className="font-semibold leading-snug text-foreground group-hover:text-primary">
-                      {r.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                      {r.description}
-                    </p>
-                    <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary">
-                      Read the guide <ArrowRight className="size-4" aria-hidden="true" />
-                    </span>
-                  </Link>
+          </div>
+          <div className="jobsheet" aria-label={`${offering.title} checklist`}>
+            <div className="jh mono">
+              <b>Job sheet · {offering.title}</b>
+              <span>Checklist</span>
+            </div>
+            <ul>
+              {offering.deliverables.slice(0, 6).map((d) => (
+                <li key={d.title}>
+                  <span className="bx" aria-hidden="true">
+                    ✓
+                  </span>
+                  {d.title}
                 </li>
               ))}
             </ul>
-          </Container>
-        </Section>
+            <div className="jf mono">
+              <span>PR: ZAH team</span>
+              <span>RV: senior reviewer</span>
+              <span className="you">Sign-off: you</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* A – what we handle */}
+      <section id="scope" className="paperbg">
+        <div className="c">
+          <div className="sh">
+            <span className="l">A</span>
+            <h2 className="serif">What we handle</h2>
+            <span className="r mono">Scope agreed with each practice</span>
+          </div>
+          <div className="svc">
+            {offering.deliverables.map((d, i) => (
+              <div key={d.title} className="pr">
+                <span className="n">A{i + 1}</span>
+                <h3>{d.title}</h3>
+                <p>{d.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* B – process */}
+      {offering.process?.length ? (
+        <section id="process">
+          <div className="c">
+            <div className="sh">
+              <span className="l">B</span>
+              <h2 className="serif">How it works</h2>
+              <span className="r mono">From handover to sign-off</span>
+            </div>
+            <ol className="steps">
+              {offering.process.map((s, i) => (
+                <li key={s.title}>
+                  <span className="init">{String(i + 1).padStart(2, "0")}</span>
+                  <div>
+                    <b>{s.title}</b>
+                    <p>{s.description}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="note">Nothing is filed by ZAH without your practice&apos;s approval.</p>
+          </div>
+        </section>
       ) : null}
 
-      <Section className="border-t border-border bg-surface">
-        <Container>
-          <div className="grid gap-5 md:grid-cols-3">
-            <div className="theme-navy rounded-2xl border border-[#e5b84a]/30 bg-[#061c3a] p-6 text-white">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#e5b84a]">Indicative price</p>
-              {price ? (
-                <>
-                  <p className="mt-3 font-serif text-3xl font-medium text-white">{fmtRange(price)}</p>
-                  <p className="mt-1 text-sm text-white/70">{price.unit} · or £{HOURLY.lo} - £{HOURLY.hi} an hour</p>
-                </>
-              ) : (
-                <>
-                  <p className="mt-3 font-serif text-3xl font-medium text-white">£{HOURLY.lo} - £{HOURLY.hi}</p>
-                  <p className="mt-1 text-sm text-white/70">an hour, or a fixed price per job</p>
-                </>
-              )}
-              <Link href="/pricing-calculator" className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#e5b84a] hover:text-[#f3d27a]">
-                Estimate your cost <ArrowRight className="size-4" aria-hidden="true" />
-              </Link>
-            </div>
-            <Link href="/sample-working-papers" className="group rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/40">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">See the output</p>
-              <p className="mt-3 font-serif text-xl font-medium text-foreground">Sample working papers</p>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Download the VAT, bank reconciliation and year-end files we hand back.</p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">Download samples <ArrowRight className="size-4" aria-hidden="true" /></span>
+      {/* C – why */}
+      <section id="why" className="paperbg">
+        <div className="c">
+          <div className="sh">
+            <span className="l">C</span>
+            <h2 className="serif">Why practices hand this to ZAH</h2>
+          </div>
+          <div className="svc four">
+            {offering.benefits.map((b, i) => (
+              <div key={b.title} className="pr">
+                <span className="n">C{i + 1}</span>
+                <h3>{b.title}</h3>
+                <p>{b.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* D – next steps */}
+      <section id="next">
+        <div className="c">
+          <div className="sh">
+            <span className="l">D</span>
+            <h2 className="serif">Before you decide</h2>
+          </div>
+          <div className="wq models">
+            <Link href="/pricing-calculator" className="w card-link">
+              <span className="id">D1</span>
+              <h3 className="serif">Pricing</h3>
+              <p>Per hour, a fixed price per job, or a dedicated team. See an indicative range for your mix of work.</p>
+              <span className="lnk">Open the pricing calculator →</span>
             </Link>
-            <Link href="/contact?offer=free-trial" className="group rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/40">
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary">Try us first</p>
-              <p className="mt-3 font-serif text-xl font-medium text-foreground">Your first 3 jobs are free</p>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Prepared, reviewed twice and tracked in ZAH Nexus - judge the quality before you pay.</p>
-              <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">Claim the free trial <ArrowRight className="size-4" aria-hidden="true" /></span>
+            <Link href="/sample-working-papers" className="w card-link">
+              <span className="id">D2</span>
+              <h3 className="serif">See the output</h3>
+              <p>Download the VAT, bank reconciliation and year-end files we hand back.</p>
+              <span className="lnk">Download samples →</span>
+            </Link>
+            <Link href={TRIAL_HREF} className="w card-link gold">
+              <span className="id">D3</span>
+              <h3 className="serif">Your first 3 jobs are free</h3>
+              <p>Prepared, reviewed twice and tracked in ZAH Nexus. Judge the quality before you pay.</p>
+              <span className="lnk">Claim your 3 free jobs →</span>
             </Link>
           </div>
-        </Container>
-      </Section>
+        </div>
+      </section>
 
-      {related.length ? (
-        <Section>
-          <Container>
-            <Reveal>
-              <SectionHeading align="left" eyebrow="Related" title="You might also need" />
-            </Reveal>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {related.map((r) => (
-                <OfferingCard
-                  key={r.href}
-                  href={r.href}
-                  title={r.title}
-                  summary={r.summary}
-                  icon={r.icon}
-                />
-              ))}
+      {/* E – FAQ */}
+      {offering.faqs?.length ? (
+        <section id="faq" className="paperbg">
+          <div className="c faqwrap">
+            <div className="sh">
+              <span className="l">E</span>
+              <h2 className="serif">Common questions</h2>
             </div>
-          </Container>
-        </Section>
+            <FaqAccordion items={offering.faqs} idPrefix={offering.slug} />
+          </div>
+        </section>
       ) : null}
 
-      <CTASection />
-    </>
+      {/* F – related */}
+      {related.length || reading.length ? (
+        <section id="related">
+          <div className="c">
+            <div className="sh">
+              <span className="l">F</span>
+              <h2 className="serif">Related</h2>
+            </div>
+            <div className="svc">
+              {related.map((r) => (
+                <Link key={r.href} href={r.href}>
+                  <span className="n">Service</span>
+                  <h3>{r.title}</h3>
+                  <p>{r.summary}</p>
+                </Link>
+              ))}
+              {reading.map((r) => (
+                <Link key={r.href} href={r.href}>
+                  <span className="n">Guide</span>
+                  <h3>{r.title}</h3>
+                  <p>{r.description}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {/* Start */}
+      <section id="start" className="startsec">
+        <div className="c">
+          <div className="start">
+            <div>
+              <div className="lab">Start here</div>
+              <div className="bignum">3</div>
+              <h2 className="serif">jobs, free. Judge us on your own work.</h2>
+              <p style={{ color: "#3a4a60" }}>
+                Any three jobs, across any of our services. See the work, the review trail and the
+                communication before you commit.
+              </p>
+              <div className="ctas">
+                <Link href={TRIAL_HREF} className="btn">
+                  Test us on 3 free jobs
+                </Link>
+                <Link href="/contact" className="lnk">
+                  Book a call →
+                </Link>
+              </div>
+            </div>
+            <div className="st3">
+              <div>
+                <b>1. A short call</b>Your software, your templates, what is piling up.
+              </div>
+              <div>
+                <b>2. Secure set-up</b>DPA signed, access agreed.
+              </div>
+              <div>
+                <b>3. Three jobs, reviewed</b>Delivered through the same trail as every paid job.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
   );
 }
