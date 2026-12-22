@@ -4,6 +4,7 @@ import Link from "next/link";
 import "../home-paper.css";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "3 Free Jobs for UK Accounting Practices",
@@ -67,9 +68,9 @@ export default function FreeTrialPage() {
               <Link href={FORM_HREF} className="btn">
                 Claim your 3 free jobs
               </Link>
-              <Link href="/contact" className="lnk">
+              <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call first →
-              </Link>
+              </a>
             </div>
           </div>
           <div className="jobsheet" aria-label="What is included">

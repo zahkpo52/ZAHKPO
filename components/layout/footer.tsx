@@ -24,8 +24,9 @@ export function Footer() {
           <div className="flex flex-col gap-6">
             <Logo />
             <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Your extended finance operations team. Helping UK accounting practices grow beyond
-              capacity - with skilled people, SOP-driven processes and ZAH Nexus.
+              <span className="font-semibold text-foreground">Outsource the work. Keep the control.</span>{" "}
+              Your extended finance operations team, helping UK accounting practices grow beyond
+              capacity with skilled people, SOP-driven processes and ZAH Nexus.
             </p>
             <NewsletterForm />
             <SocialLinks />

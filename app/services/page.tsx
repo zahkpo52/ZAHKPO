@@ -5,6 +5,7 @@ import "../home-paper.css";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
 import { serviceCategories, services } from "@/content/services";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "Outsourced Accounting Services for UK Firms",
@@ -53,9 +54,9 @@ export default function ServicesPage() {
               <Link href={TRIAL_HREF} className="btn">
                 Test us on 3 free jobs
               </Link>
-              <Link href="/contact" className="lnk">
+              <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -105,9 +106,9 @@ export default function ServicesPage() {
                 <Link href={TRIAL_HREF} className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href="/contact" className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">

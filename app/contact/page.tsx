@@ -68,6 +68,12 @@ export default function ContactPage() {
                   </a>
                 </li>
                 <li>
+                  <b>Book a call:</b>{" "}
+                  <a href={siteConfig.bookingUrl} target="_blank" rel="noopener noreferrer" className="lnk">
+                    15-minute Teams intro with Mustafa →
+                  </a>
+                </li>
+                <li>
                   <b>WhatsApp us (messages only):</b>{" "}
                   <a href={wa} target="_blank" rel="noopener noreferrer" className="lnk">
                     {contact.ukOffice.phone}

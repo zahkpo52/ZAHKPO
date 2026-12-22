@@ -9,6 +9,7 @@ import { FaqAccordion } from "@/components/marketing/faq-section";
 import { homeFaqs } from "@/content/home";
 import { founders } from "@/content/team";
 import { clientTestimonials } from "@/content/testimonials";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "ZAH KPO | Extended Finance Operations Team for UK Practices",
@@ -30,7 +31,6 @@ export const metadata: Metadata = buildMetadata({
 });
 
 const TRIAL_HREF = "/contact?offer=free-trial";
-const CALL_HREF = "/contact";
 
 const worries = [
   {
@@ -141,15 +141,16 @@ export default function HomePage() {
             <p className="sub">
               We prepare the routine work for UK accounting practices: bookkeeping, VAT, year-end,
               payroll and tax. It is done in your software, to your templates. A senior reviewer checks
-              every job, and nothing goes to your client or HMRC until you approve it.
+              every job, and nothing goes to your client or HMRC until you approve it.{" "}
+              <b>Outsource the work. Keep the control.</b>
             </p>
             <div className="ctas">
               <Link href={TRIAL_HREF} className="btn">
                 Test us on 3 free jobs
               </Link>
-              <Link href={CALL_HREF} className="lnk">
+              <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
-              </Link>
+              </a>
             </div>
             <div className="freebox">
               <span className="big">3</span>
@@ -485,9 +486,9 @@ export default function HomePage() {
                 <Link href={TRIAL_HREF} className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href={CALL_HREF} className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">

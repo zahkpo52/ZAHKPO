@@ -5,6 +5,7 @@ import "@/app/home-paper.css";
 import type { OfferingBase } from "@/types/content";
 import { FaqAccordion } from "./faq-section";
 import type { Crumb } from "./breadcrumb";
+import { siteConfig } from "@/lib/site";
 
 export interface ReadingItem {
   href: string;
@@ -58,9 +59,9 @@ export function ServiceDetail({
               <Link href={TRIAL_HREF} className="btn">
                 Test us on 3 free jobs
               </Link>
-              <Link href="/contact" className="lnk">
+              <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
-              </Link>
+              </a>
             </div>
           </div>
           <div className="jobsheet" aria-label={`${offering.title} checklist`}>
@@ -238,9 +239,9 @@ export function ServiceDetail({
                 <Link href={TRIAL_HREF} className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href="/contact" className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">

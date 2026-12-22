@@ -14,6 +14,9 @@ export const siteConfig = {
   promise: "Helping UK Accounting Practices Grow Beyond Capacity",
   description:
     "ZAH KPO is the extended finance operations team for UK accounting practices: bookkeeping, year-end, VAT, payroll and tax, reviewed twice and on time.",
+  /** Microsoft Bookings page (Mustafa's 15-minute intro call). Bookings email the organiser and add the call to his Outlook calendar. */
+  bookingUrl:
+    "https://bookings.cloud.microsoft/bookwithme/user/98a26621776946378805589c4b3c3bb8@zahkpo.com/meetingtype/p27bWmhGC0qF3saty80IHg2?anonymous",
   contact: {
     phoneAlt: "+91 79999 83500",
     phoneAltHref: "+917999983500",
