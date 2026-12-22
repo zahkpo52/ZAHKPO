@@ -27,8 +27,9 @@ export const clientTestimonials: Testimonial[] = [
   {
     quote:
       "ZAH KPO has become a dependable extension of our practice. The team is proactive - they raise queries early instead of waiting to be chased - and their turnaround is very good. What I value most is that they learn from their mistakes: once a review point is raised, we do not see it again.",
-    author: "Juzer Kimti",
-    role: "Director, Kimti and Co Accountants",
-    company: "Kimti and Co Accountants",
+    // Anonymised with the client's OK (22 Dec 2026). Do not name the practice.
+    author: "Director",
+    role: "UK accountancy practice, London",
+    company: "UK accountancy practice",
   },
 ];
