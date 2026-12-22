@@ -202,3 +202,14 @@
 .wp .never li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:18px;color:#fff}
 .wp .never li span{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.1);color:#f0a8a0;font-weight:800;font-size:13px}
 .wp .svc .pr .ticks{margin-top:8px}
+.wp .glance.one{grid-template-columns:1fr}
+.wp .w .price{font-size:26px;color:#96690f;margin:2px 0 10px}
+.wp .ranges{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:0}
+.wp .ranges div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #d9d3c2;padding:14px 0}
+.wp .ranges dt{font-weight:600}.wp .ranges dd{margin:0;color:#3a4a60;text-align:right;font-variant-numeric:tabular-nums}
+.wp .estimator{background:#fff;border:1px solid #d9d3c2;padding:20px;color:#16253b}
+.wp .contact-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+.wp .form-card{background:#fff;border:1.5px solid #16253b;box-shadow:0 20px 50px rgba(22,37,59,.12)}
+.wp .form-card .jh{display:flex;justify-content:space-between;padding:12px 18px;border-bottom:1.5px solid #16253b;font-size:13px;background:#fffdf7}
+.wp .form-card .fc-body{padding:22px}
+@media (max-width:900px){.wp .ranges,.wp .contact-grid{grid-template-columns:1fr}}
