@@ -74,6 +74,10 @@ export default function ContactPage() {
                   </a>
                 </li>
                 <li>
+                  <b>Working hours:</b> Monday to Friday, 11:00–20:00 IST. That is 05:30–14:30 UK time in winter
+                  (GMT) and 06:30–15:30 in summer (BST). We reply within one working day.
+                </li>
+                <li>
                   <b>UK correspondence address:</b> {contact.ukOffice.address.join(", ")}
                 </li>
                 <li>

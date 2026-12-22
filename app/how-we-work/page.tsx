@@ -58,6 +58,7 @@ const needs = [
 const faqs = [
   { question: "How long does it take to get started?", answer: "Once the scope is agreed and secure access is set up, we can start on your three free jobs. The pace after that is up to you." },
   { question: "Do we have to commit to a minimum volume?", answer: "No. Many practices start with a few jobs or a single service and add more once they are happy with the quality." },
+  { question: "When does your team work?", answer: "Monday to Friday, 11:00–20:00 India time. That is 05:30–14:30 UK time in winter (GMT) and 06:30–15:30 in summer (BST), so work moves on during your morning. We reply to queries within one working day." },
   { question: "Who talks to our clients?", answer: "Usually your practice does. We send our queries to you in one clear list, and you decide what goes to the client." },
   { question: "How is your pricing structured?", answer: "It is flexible: per hour, a fixed price per job, or a dedicated team. The pricing calculator gives an indicative range for your mix of work, and we confirm a quote once we understand your volumes." },
   { question: "Can we start with just a few hours?", answer: "Yes. Many practices do not hand over all their work at the start. You can begin with a small block of hours or a handful of jobs and scale up when you are comfortable." },
