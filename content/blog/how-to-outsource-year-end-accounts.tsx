@@ -88,7 +88,7 @@ export default function Body() {
       <p>
         Our <Link href="/services/year-end-accounts">year-end accounts</Link> service is built for
         exactly this model: we work in your software and templates, every set is prepared and
-        independently reviewed, and we can take care of{" "}
+        checked by a senior reviewer, and we can take care of{" "}
         <Link href="/services/ixbrl-tagging">iXBRL tagging</Link> and{" "}
         <Link href="/services/corporation-tax">corporation tax computations</Link> in the same
         workflow. <Link href="/contact">Talk to us</Link> about a pilot batch.
