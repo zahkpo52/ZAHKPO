@@ -32,7 +32,7 @@ export const softwarePages: OfferingBase[] = [
     process: [
       { title: "Access", description: "You invite us as a user in each client's Xero organisation." },
       { title: "Agree the routine", description: "We confirm coding rules, frequency and your review points." },
-      { title: "Process and review", description: "Work is prepared, then checked by an independent reviewer." },
+      { title: "Process and review", description: "Work is prepared, then checked by a senior reviewer." },
       { title: "Hand back", description: "You receive a short summary and one consolidated query list." },
     ],
     benefits: [
@@ -73,7 +73,7 @@ export const softwarePages: OfferingBase[] = [
     process: [
       { title: "Access", description: "You add us through QuickBooks Online Accountant or as a user." },
       { title: "Agree the routine", description: "We confirm the chart of accounts, rules and frequency." },
-      { title: "Process and review", description: "Every file is prepared, then independently reviewed." },
+      { title: "Process and review", description: "Every file is prepared, then checked by a senior reviewer." },
       { title: "Hand back", description: "A short summary and one query list for anything unclear." },
     ],
     benefits: [
@@ -155,7 +155,7 @@ export const softwarePages: OfferingBase[] = [
     process: [
       { title: "Access", description: "You give us access to client accounts through FreeAgent." },
       { title: "Agree the routine", description: "We set the frequency and the categories you prefer." },
-      { title: "Process and review", description: "Prepared, then checked by an independent reviewer." },
+      { title: "Process and review", description: "Prepared, then checked by a senior reviewer." },
       { title: "Hand back", description: "A short summary and one consolidated query list." },
     ],
     benefits: [

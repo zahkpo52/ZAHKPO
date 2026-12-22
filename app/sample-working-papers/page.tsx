@@ -64,7 +64,7 @@ const standards = [
   ["One format, every job", "Same layout, numbering and sign-off block whoever prepares the work."],
   ["Every figure traced", "Ledger to return, statement to ledger, prior year to current year."],
   ["Review points kept", "Each query logged with its status, so nothing is lost between periods."],
-  ["Two sign-offs", "Prepared and independently reviewed at ZAH before it reaches your partner."],
+  ["Two sign-offs", "Prepared, then checked by a senior reviewer at ZAH before it reaches your partner."],
 ];
 
 export default function SampleWorkingPapersPage() {

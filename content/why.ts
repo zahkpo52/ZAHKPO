@@ -43,9 +43,9 @@ export const whyDifferentiators: Differentiator[] = [
     title: "Reviewed twice before it reaches you",
     tagline: "You receive reviewed work, not a first draft",
     description:
-      "Every job is prepared by one accountant and checked by a second against the service checklist, with founder review on every engagement. Review points are logged in ZAH Nexus so the same point does not come back next period.",
+      "Every job is prepared by a ZAH team member against the service checklist and checked by a senior reviewer. Review points are logged in ZAH Nexus so the same point does not come back next period.",
     points: [
-      "Preparer and independent reviewer on every job",
+      "Preparer and senior reviewer on every job",
       "A written checklist for each service, completed before review",
       "Queries sent back in one clear list",
     ],

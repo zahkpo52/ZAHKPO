@@ -82,7 +82,7 @@ export function RiskRegister() {
           </Link>
           .{" "}
           <span className="italic">
-            &ldquo;Once a review point is raised, we do not see it again.&rdquo; – Juzer Kimti, Kimti and Co
+            &ldquo;Once a review point is raised, we do not see it again.&rdquo; – Director, UK accountancy practice, London
           </span>
         </p>
         <span
