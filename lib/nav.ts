@@ -142,12 +142,27 @@ export const resourceLinks: NavLink[] = [
   { label: "FAQ", href: "/faq", description: "Answers to common outsourcing questions." },
 ];
 
+/**
+ * Main menu (decision 22 Dec 2026): five items only – How we work, Services,
+ * ZAH Nexus, Security, About – plus Client login and "Test us on 3 free jobs".
+ * Everything else is reached from the footer, and on mobile from "More".
+ */
 export const primaryNav: NavLink[] = [
-  { label: "About", href: "/about" },
+  { label: "How we work", href: "/how-we-work" },
   { label: "Services", href: "/services" },
   { label: "ZAH Nexus", href: "/nexus" },
+  { label: "Security", href: "/security" },
+  { label: "About", href: "/about" },
+];
+
+/** Mobile menu "More" list. */
+export const moreLinks: NavLink[] = [
   { label: "Why ZAH", href: "/why-zah-kpo" },
+  { label: "Case study", href: "/case-study" },
+  { label: "Blog", href: "/blog" },
   { label: "Free tools", href: "/free-tools" },
+  { label: "Pricing calculator", href: "/pricing-calculator" },
+  { label: "FAQ", href: "/faq" },
   { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },
 ];
@@ -160,38 +175,36 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
       { label: "Year-End Accounts", href: "/services/year-end-accounts" },
       { label: "VAT Returns", href: "/services/vat-returns" },
       { label: "Payroll", href: "/services/payroll" },
-      { label: "CFO & Advisory", href: "/services/cfo-advisory" },
+      { label: "Management Accounts", href: "/services/management-accounts" },
       { label: "Audit Support", href: "/services/audit-support" },
+      { label: "All services", href: "/services" },
     ],
   },
-  // {
-  //   title: "Industries",
-  //   links: specialtyLinks.map(({ label, href }) => ({ label, href })),
-  // },
   {
-    title: "Free tools",
+    title: "Resources",
     links: [
-      { label: "Pricing calculator", href: "/pricing-calculator" },
-      { label: "In-house vs outsourcing", href: "/in-house-cost-calculator" },
-      { label: "Sample working papers", href: "/sample-working-papers" },
-      { label: "UK tax deadline calculator", href: "/uk-tax-deadlines" },
+      { label: "Blog", href: "/blog" },
       { label: "Case study", href: "/case-study" },
       { label: "Industries", href: "/industries" },
+      { label: "Free tools", href: "/free-tools" },
+      { label: "Pricing calculator", href: "/pricing-calculator" },
+      { label: "In-house vs outsourcing", href: "/in-house-cost-calculator" },
+      { label: "UK tax deadline calculator", href: "/uk-tax-deadlines" },
+      { label: "Sample working papers", href: "/sample-working-papers" },
+      { label: "FAQ", href: "/faq" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "About", href: "/about" },
-      { label: "Why ZAH", href: "/why-zah-kpo" },
       { label: "How we work", href: "/how-we-work" },
+      { label: "Why ZAH", href: "/why-zah-kpo" },
+      { label: "About", href: "/about" },
       { label: "ZAH Nexus", href: "/nexus" },
       { label: "Security & quality", href: "/security" },
       { label: "UK GDPR", href: "/gdpr" },
       { label: "Software we use", href: "/software" },
       { label: "Careers", href: "/careers" },
-      { label: "Blog", href: "/blog" },
-      { label: "FAQ", href: "/faq" },
       { label: "Contact", href: "/contact" },
     ],
   },
