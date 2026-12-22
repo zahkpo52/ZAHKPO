@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, MessageCircle } from "lucide-react";
 
 import { Card } from "@/components/ui/card";
 import { Container, Section } from "@/components/ui/section";
@@ -51,14 +51,16 @@ export default function ContactPage() {
             <div className="space-y-8">
               <div className="space-y-3">
                 <a
-                  href={`tel:${contact.ukOffice.phoneHref}`}
+                  href={`https://wa.me/${contact.ukOffice.phoneHref.replace("+", "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-3 text-foreground transition-colors hover:text-primary"
                 >
                   <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
-                    <Phone className="size-5" aria-hidden="true" />
+                    <MessageCircle className="size-5" aria-hidden="true" />
                   </span>
                   <span>
-                    <span className="block text-xs text-muted-foreground">Call us</span>
+                    <span className="block text-xs text-muted-foreground">WhatsApp us (messages only)</span>
                     <span className="font-medium">{contact.ukOffice.phone}</span>
                     {/* <span className="block font-medium">{contact.phoneAlt}</span> */}
                   </span>

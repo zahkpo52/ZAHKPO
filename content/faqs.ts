@@ -45,7 +45,7 @@ export const faqs: Faq[] = [
     category: "AI & technology",
     question: "How does AI improve accounting?",
     answer:
-      "AI automates repetitive tasks like data entry and reconciliation, processes large volumes quickly and surfaces real-time insight. Qualified accountants review the output, so you get speed and accuracy together.",
+      "AI automates repetitive tasks like data entry and reconciliation, processes large volumes quickly and surfaces real-time insight. A senior reviewer checks the output, so you get speed and accuracy together.",
   },
   {
     category: "AI & technology",

@@ -15,7 +15,7 @@ export const founders: Founder[] = [
     name: "Husain Sangam",
     role: "Co-Founder & Director",
     credential: "Chartered Accountant (CA)",
-    bio: "Chartered Accountant with 7+ years of experience in audit, financial reporting, compliance, and process improvement. Experience includes working with Deloitte Haskins & Sells and supporting clients across diverse industries.",
+    bio: "Chartered Accountant with 7+ years of experience in audit, financial reporting, compliance, and process improvement. Experience supporting clients across diverse industries.",
     image: {
       src: "/team/husain-sangam.webp",
       alt: "Husain Sangam, Co-Founder & Director of ZAH KPO",

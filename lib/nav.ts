@@ -86,26 +86,6 @@ export const serviceGroups: MegaGroup[] = [
       },
     ],
   },
-  {
-    label: "Company Secretarial",
-    items: [
-      {
-        label: "Business Setup",
-        href: "/services/business-setup",
-        description: "Formation to dissolution, fully supported.",
-      },
-      {
-        label: "Tax Registrations",
-        href: "/services/tax-registrations",
-        description: "VAT, PAYE, SA and CIS - right first time.",
-      },
-      {
-        label: "Corporate Due Diligence",
-        href: "/services/corporate-due-diligence",
-        description: "Director IDV, AML/KYC and statutory support.",
-      },
-    ],
-  },
 ];
 
 // export const specialtyLinks: NavLink[] = [
@@ -138,16 +118,14 @@ export const serviceGroups: MegaGroup[] = [
 
 /**
  * Balanced columns for the desktop Services mega menu. Compliance is the tallest
- * group, so the short CFO & Advisory and Audit Support groups share a column -
- * and Specialties pairs with Company Secretarial - to keep the panel height even.
+ * group, so the short CFO & Advisory and Audit Support groups share a column, to
+ * keep the panel height even. Business setup, tax registrations and due diligence
+ * stay live as pages but are no longer in the menu (decision 22 Dec 2026).
  */
 export const serviceMenuColumns: MegaGroup[][] = [
   serviceGroups.filter((g) => g.label === "Core Finance & Accounting"),
   serviceGroups.filter((g) => g.label === "Compliance"),
   serviceGroups.filter((g) => g.label === "CFO & Advisory" || g.label === "Audit Support"),
-  [...serviceGroups.filter((g) => g.label === "Company Secretarial")
-    // , specialtiesGroup
-    ],
 ];
 
 export const resourceLinks: NavLink[] = [

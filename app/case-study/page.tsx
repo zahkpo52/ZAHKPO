@@ -14,7 +14,7 @@ import { caseStudy } from "@/content/home";
 export const metadata: Metadata = buildMetadata({
   title: "Case Study: Clearing a UK Practice's Backlog",
   description:
-    "How a dedicated ZAH KPO team cleared a UK accounting firm's bookkeeping and VAT backlog: 100% on-time VAT submissions, no penalties and 35% less processing time.",
+    "How a dedicated ZAH KPO team cleared a UK accounting firm's bookkeeping and VAT backlog: 100% on-time VAT submissions and no penalties.",
   path: "/case-study",
   keywords: ["accounting outsourcing case study", "UK accountancy practice outsourcing results"],
 });
@@ -24,7 +24,7 @@ const crumbs = [{ label: "Home", href: "/" }, { label: "Case study" }];
 const results = [
   { value: 100, suffix: "%", label: "VAT returns submitted on time" },
   { value: 0, suffix: "", label: "Penalties on returns we prepared" },
-  { value: 35, suffix: "%", label: "Less time spent processing" },
+  { value: 24, suffix: "hr", label: "Typical response to queries" },
   { value: 5000, suffix: "+", label: "Hours delivered" },
 ];
 

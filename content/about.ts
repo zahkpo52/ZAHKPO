@@ -73,7 +73,7 @@ export const timeline: { year: string; title: string; description: string }[] = 
     year: "Built on experience",
     title: "Founder-led delivery",
     description:
-      "Co-founders Husain Sangam (CA) and Mustafa Bag bring 12+ combined years in UK accounting, audit and compliance to every engagement.",
+      "Co-founders Husain Sangam (CA) and Mustafa Bag have 12+ combined years in UK accounting, audit and compliance.",
   },
   {
     year: "People · Process · Technology",

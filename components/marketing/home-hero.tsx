@@ -66,8 +66,7 @@ export function HomeHero() {
               ))}
             </div>
             <p className="text-sm leading-relaxed text-foreground/75">
-              Got a worry that isn&apos;t here? Ask <strong className="text-white">Husain</strong> (Chartered
-              Accountant) or <strong className="text-white">Mustafa</strong> directly on a call.
+              Got a worry that isn&apos;t here? Ask our founders directly on a call.
             </p>
           </div>
         </div>

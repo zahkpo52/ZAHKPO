@@ -84,7 +84,7 @@ export function Navbar() {
                 />
               </NavigationMenu.Trigger>
               <NavigationMenu.Content className="absolute left-0 top-full z-50 mt-2.5 rounded-2xl border border-white/10 bg-[#0a2243] shadow-[0_18px_48px_rgba(3,24,51,0.35)] data-[state=closed]:animate-fade-out data-[state=open]:animate-fade-in">
-                <div className="grid max-h-[calc(100vh-6rem)] w-[52rem] grid-cols-4 gap-x-6 gap-y-6 overflow-y-auto p-6">
+                <div className="grid max-h-[calc(100vh-6rem)] w-[42rem] grid-cols-3 gap-x-6 gap-y-6 overflow-y-auto p-6">
                   {serviceMenuColumns.map((column, i) => (
                     <div key={i} className="space-y-6">
                       {column.map((group) => (

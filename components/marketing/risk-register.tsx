@@ -30,7 +30,7 @@ export function RiskRegister() {
         <p className="text-xs leading-relaxed text-[#1c2b3f] sm:text-right">
           Ref: ZAH/RR/01
           <br />
-          Prepared: ZAH team · Reviewed: HS (CA)
+          Prepared: ZAH team · Reviewed: senior reviewer
         </p>
       </div>
 
