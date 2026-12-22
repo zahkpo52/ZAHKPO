@@ -16,9 +16,7 @@ import {
 } from "@/components/ui/accordion";
 import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Logo } from "./logo";
-import { resourceLinks, serviceGroups, serviceMenuColumns }
-  from "@/lib/nav";
-// , specialtiesGroup } 
+import { moreLinks, serviceGroups, serviceMenuColumns } from "@/lib/nav";
 
 const triggerClass =
   "group inline-flex h-9 items-center gap-1 rounded-md px-3 text-sm font-medium text-foreground/80 transition-colors hover:bg-white/5 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring data-[state=open]:text-foreground";
@@ -41,6 +39,8 @@ function useScrolled() {
   return scrolled;
 }
 
+
+const mobileLink = "block border-b border-white/10 py-3.5 text-base font-medium text-foreground";
 
 /** ZAH Nexus sign-in for client firms' UK teams. */
 const NEXUS_LOGIN = "https://zahkpo.pages.dev/";
@@ -69,8 +69,8 @@ export function Navbar() {
           <NavigationMenu.List className="flex items-center gap-0.5">
             <NavigationMenu.Item>
               <NavigationMenu.Link asChild>
-                <Link href="/about" className={navLinkClass(pathname === "/about")}>
-                  About
+                <Link href="/how-we-work" className={navLinkClass(pathname === "/how-we-work")}>
+                  How we work
                 </Link>
               </NavigationMenu.Link>
             </NavigationMenu.Item>
@@ -131,56 +131,16 @@ export function Navbar() {
 
             <NavigationMenu.Item>
               <NavigationMenu.Link asChild>
-                <Link
-                  href="/why-zah-kpo"
-                  className={navLinkClass(pathname === "/why-zah-kpo")}
-                >
-                  Why ZAH
-                </Link>
-              </NavigationMenu.Link>
-            </NavigationMenu.Item>
-
-            <NavigationMenu.Item className="relative">
-              <NavigationMenu.Trigger className={triggerClass}>
-                Resources
-                <ChevronDown
-                  className="size-4 transition-transform duration-200 group-data-[state=open]:rotate-180"
-                  aria-hidden="true"
-                />
-              </NavigationMenu.Trigger>
-              <NavigationMenu.Content className="absolute left-0 top-full z-50 mt-2.5 rounded-2xl border border-white/10 bg-[#0a2243] shadow-[0_18px_48px_rgba(3,24,51,0.35)] data-[state=closed]:animate-fade-out data-[state=open]:animate-fade-in">
-                <div className="grid w-[36rem] grid-cols-2 gap-x-1 p-3">
-                  {resourceLinks.map((item) => (
-                    <NavigationMenu.Link asChild key={item.href}>
-                      <Link
-                        href={item.href}
-                        className="block rounded-lg p-3 transition-colors hover:bg-white/5"
-                      >
-                        <span className="block text-sm font-medium text-foreground">
-                          {item.label}
-                        </span>
-                        <span className="mt-0.5 block text-xs leading-snug text-slate-300">
-                          {item.description}
-                        </span>
-                      </Link>
-                    </NavigationMenu.Link>
-                  ))}
-                </div>
-              </NavigationMenu.Content>
-            </NavigationMenu.Item>
-
-            <NavigationMenu.Item>
-              <NavigationMenu.Link asChild>
-                <Link href="/free-tools" className={navLinkClass(pathname === "/free-tools")}>
-                  Free tools
+                <Link href="/security" className={navLinkClass(pathname === "/security")}>
+                  Security
                 </Link>
               </NavigationMenu.Link>
             </NavigationMenu.Item>
 
             <NavigationMenu.Item>
               <NavigationMenu.Link asChild>
-                <Link href="/careers" className={navLinkClass(pathname === "/careers")}>
-                  Careers
+                <Link href="/about" className={navLinkClass(pathname === "/about")}>
+                  About
                 </Link>
               </NavigationMenu.Link>
             </NavigationMenu.Item>
@@ -198,7 +158,7 @@ export function Navbar() {
             Client login
           </a>
           <Button asChild size="sm" className="hidden sm:inline-flex">
-            <Link href="/contact">Book a Discovery Call</Link>
+            <Link href="/contact?offer=free-trial">Test us on 3 free jobs</Link>
           </Button>
 
           <Sheet open={open} onOpenChange={setOpen}>
@@ -215,20 +175,15 @@ export function Navbar() {
               <SheetTitle className="sr-only">Navigation menu</SheetTitle>
               <Logo />
               <nav className="-mx-1 flex-1 overflow-y-auto px-1 text-foreground">
-                <Link
-                  href="/about"
-                  className="block border-b border-white/10 py-3.5 text-base font-medium text-foreground"
-                >
-                  About
+                <Link href="/how-we-work" className={mobileLink}>
+                  How we work
                 </Link>
                 <Accordion type="multiple">
                   <AccordionItem value="services">
                     <AccordionTrigger>Services</AccordionTrigger>
                     <AccordionContent>
                       <div className="space-y-4">
-                        {[...serviceGroups,
-                          // specialtiesGroup
-                        ].map((group) => (
+                        {serviceGroups.map((group) => (
                           <div key={group.label}>
                             <p className="mb-1.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                               {group.label}
@@ -250,11 +205,22 @@ export function Navbar() {
                       </div>
                     </AccordionContent>
                   </AccordionItem>
-                  <AccordionItem value="resources">
-                    <AccordionTrigger>Resources</AccordionTrigger>
+                </Accordion>
+                <Link href="/nexus" className={mobileLink}>
+                  ZAH Nexus
+                </Link>
+                <Link href="/security" className={mobileLink}>
+                  Security
+                </Link>
+                <Link href="/about" className={mobileLink}>
+                  About
+                </Link>
+                <Accordion type="multiple">
+                  <AccordionItem value="more">
+                    <AccordionTrigger>More</AccordionTrigger>
                     <AccordionContent>
                       <ul className="space-y-0.5">
-                        {resourceLinks.map((item) => (
+                        {moreLinks.map((item) => (
                           <li key={item.href}>
                             <Link
                               href={item.href}
@@ -268,36 +234,6 @@ export function Navbar() {
                     </AccordionContent>
                   </AccordionItem>
                 </Accordion>
-                <Link
-                  href="/nexus"
-                  className="block border-b border-white/10 py-3.5 text-base font-medium text-foreground"
-                >
-                  ZAH Nexus
-                </Link>
-                <Link
-                  href="/why-zah-kpo"
-                  className="block border-b border-white/10 py-3.5 text-base font-medium text-foreground"
-                >
-                  Why ZAH
-                </Link>
-                <Link
-                  href="/free-tools"
-                  className="block border-b border-white/10 py-3.5 text-base font-medium text-foreground"
-                >
-                  Free tools
-                </Link>
-                <Link
-                  href="/careers"
-                  className="block border-b border-white/10 py-3.5 text-base font-medium text-foreground"
-                >
-                  Careers
-                </Link>
-                <Link
-                  href="/contact"
-                  className="block border-b border-white/10 py-3.5 text-base font-medium text-foreground"
-                >
-                  Contact
-                </Link>
                 <a
                   href={NEXUS_LOGIN}
                   target="_blank"
@@ -311,7 +247,7 @@ export function Navbar() {
               <div className="flex items-center justify-between gap-3 border-t border-border pt-4">
                 <SheetClose asChild>
                   <Button asChild className="flex-1">
-                    <Link href="/contact">Book a Discovery Call</Link>
+                    <Link href="/contact?offer=free-trial">Test us on 3 free jobs</Link>
                   </Button>
                 </SheetClose>
               </div>
