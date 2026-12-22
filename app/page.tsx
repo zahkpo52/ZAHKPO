@@ -10,6 +10,7 @@ import { homeFaqs } from "@/content/home";
 import { founders } from "@/content/team";
 import { clientTestimonials } from "@/content/testimonials";
 import { siteConfig } from "@/lib/site";
+import { PracticeCheckButton } from "@/components/marketing/practice-check";
 
 export const metadata: Metadata = buildMetadata({
   title: "ZAH KPO | Extended Finance Operations Team for UK Practices",
@@ -151,6 +152,10 @@ export default function HomePage() {
               <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
               </a>
+            </div>
+            <div className="pc-launch">
+              <span>Not sure what to hand over first?</span>
+              <PracticeCheckButton source="home_hero" />
             </div>
             <div className="freebox">
               <span className="big">3</span>

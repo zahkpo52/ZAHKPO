@@ -16,6 +16,7 @@ export const pageDates: Record<string, string> = {
   "/contact": "2026-12-22",
   "/pricing-calculator": "2026-12-22",
   "/free-trial": "2026-12-22",
+  "/practice-check": "2026-12-22",
   "/uk-tax-deadlines": "2026-11-16",
   "/free-tools": "2026-11-16",
   "/why-zah-kpo": "2026-12-02",

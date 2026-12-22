@@ -20,6 +20,7 @@ Key facts:
 ## Main pages
 - [Home](https://www.zahkpo.com/): overview, common worries about outsourcing answered, services, the review trail (preparer, senior reviewer, practice sign-off), ZAH Nexus screens, founders, results, data security, the 3 free jobs offer and FAQ
 - [3 free jobs](https://www.zahkpo.com/free-trial/): how the free trial works
+- [Practice Capacity Check](https://www.zahkpo.com/practice-check/): free 2-minute diagnostic for UK practices: where the pressure is, what to outsource first, answers to common worries
 - [Services](https://www.zahkpo.com/services/): all outsourced services for UK practices
 - [How we work and pricing models](https://www.zahkpo.com/how-we-work/): process, per hour / per job / dedicated team
 - [ZAH Nexus](https://www.zahkpo.com/nexus/): the shared workflow platform for UK and India teams
