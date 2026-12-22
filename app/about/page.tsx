@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
 import { mission, vision } from "@/content/about";
 import { founders } from "@/content/team";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "About Us – Your Extended Finance Operations Team",
@@ -33,12 +34,13 @@ const glance: [string, string][] = [
   ["Company", "Zah Professional Services Private Limited, trading as ZAH KPO. Founded 2025."],
   ["Who we serve", "UK accountancy practices and bookkeeping firms."],
   ["Where we work", "Delivery centre in Khargone, India, working inside your UK software."],
+  ["Team", "A core team of 5 to 6 people, growing as practices join. We hire continuously, so capacity grows with your work."],
   ["Leadership", "Husain Sangam (Chartered Accountant) and Mustafa Bag (B.Com, ACCA part-qualified)."],
   ["Services", "Bookkeeping, year-end accounts, VAT, payroll and CIS, management accounts, tax and audit support."],
   ["Software", "Xero, QuickBooks, Sage, FreeAgent, Dext, Hubdoc and Excel."],
   ["Pricing", "Per hour, per job or a dedicated team. Your first three jobs are free; see the pricing calculator for indicative ranges."],
   ["Quality", "Every job prepared against a checklist and checked by a senior reviewer, tracked in ZAH Nexus."],
-  ["Data protection", "Article 28 DPA and the ICO's IDTA or UK Addendum, signed before any file is shared."],
+  ["Data protection", "Article 28 DPA and the ICO's IDTA or UK Addendum, signed before any file is shared. Around 110 written policies, procedures and registers."],
   ["Contact", "info@zahkpo.com or WhatsApp +44 784 842 6766 (messages only)."],
 ];
 
@@ -69,9 +71,9 @@ export default function AboutPage() {
               <Link href={TRIAL_HREF} className="btn">
                 Test us on 3 free jobs
               </Link>
-              <Link href="/contact" className="lnk">
+              <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
-              </Link>
+              </a>
             </div>
           </div>
           <div className="paper">
@@ -287,9 +289,9 @@ export default function AboutPage() {
                 <Link href={TRIAL_HREF} className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href="/contact" className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">

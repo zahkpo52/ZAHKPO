@@ -34,6 +34,14 @@ function saveChoice(choice: Exclude<Choice, null>) {
   }
 }
 
+type Gtag = (...args: unknown[]) => void;
+
+/** Send a GA4 event if Analytics has loaded (only after the visitor accepts cookies). */
+export function trackEvent(name: string, params: Record<string, unknown> = {}) {
+  const gtag = (window as unknown as { gtag?: Gtag }).gtag;
+  if (typeof gtag === "function") gtag("event", name, params);
+}
+
 export function openCookieSettings() {
   window.dispatchEvent(new Event(OPEN_EVENT));
 }
@@ -58,6 +66,21 @@ export function ConsentScripts() {
       window.removeEventListener(OPEN_EVENT, reopen);
     };
   }, []);
+
+  // Enquiry tracking: WhatsApp, booking and email clicks anywhere on the site.
+  React.useEffect(() => {
+    if (choice !== "accepted") return;
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement | null)?.closest?.("a");
+      const href = a?.getAttribute("href") ?? "";
+      const where = window.location.pathname;
+      if (href.includes("wa.me/")) trackEvent("whatsapp_click", { page: where });
+      else if (href.includes("bookings.cloud.microsoft")) trackEvent("book_call_click", { page: where });
+      else if (href.startsWith("mailto:")) trackEvent("email_click", { page: where });
+    };
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, [choice]);
 
   function decide(next: Exclude<Choice, null>) {
     const wasAccepted = choice === "accepted";

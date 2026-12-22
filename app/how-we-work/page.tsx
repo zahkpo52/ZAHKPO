@@ -5,6 +5,7 @@ import "../home-paper.css";
 import { FaqAccordion } from "@/components/marketing/faq-section";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "How Outsourcing With ZAH Works",
@@ -91,9 +92,9 @@ export default function HowWeWorkPage() {
               <Link href={TRIAL_HREF} className="btn">
                 Test us on 3 free jobs
               </Link>
-              <Link href="/contact" className="lnk">
+              <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -285,9 +286,9 @@ export default function HowWeWorkPage() {
                 <Link href={TRIAL_HREF} className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href="/contact" className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">

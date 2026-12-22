@@ -13,6 +13,7 @@ import { Label } from "@/components/ui/label";
 import { FieldError } from "@/components/ui/field-error";
 import { cn } from "@/lib/utils";
 import { siteConfig } from "@/lib/site";
+import { trackEvent } from "@/components/consent/consent-scripts";
 import { contactSchema, contactTopics, type ContactValues } from "@/lib/validations";
 
 /** Enquiries go straight to this inbox from the visitor's own email - no third-party form service. */
@@ -95,6 +96,7 @@ export function ContactForm() {
   function onSubmit(values: ContactValues) {
     if (values.website) return; // honeypot
     const mail = compose(values);
+    trackEvent("generate_lead", { form: "contact", topic: values.topic ?? "General enquiry" });
     setSent(mail);
     window.location.assign(`mailto:${TO}?subject=${encodeURIComponent(mail.subject)}&body=${encodeURIComponent(mail.body)}`);
   }
@@ -140,6 +142,11 @@ export function ContactForm() {
           >
             {copied ? <Check className="size-4" aria-hidden="true" /> : <Copy className="size-4" aria-hidden="true" />}
             {copied ? "Copied" : "Copy message"}
+          </Button>
+          <Button asChild variant="secondary" size="sm">
+            <a href={siteConfig.bookingUrl} target="_blank" rel="noopener noreferrer">
+              Book a 15-minute call
+            </a>
           </Button>
           <Button asChild variant="secondary" size="sm">
             <a href={wa} target="_blank" rel="noreferrer">

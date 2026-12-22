@@ -7,6 +7,7 @@ import { FaqAccordion } from "@/components/marketing/faq-section";
 import { NexusBridge } from "@/components/marketing/nexus";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = buildMetadata({
   title: "ZAH Nexus: One Workspace for Your Team and Ours",
@@ -253,9 +254,9 @@ export default function NexusPage() {
                 <Link href={TRIAL_HREF} className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href="/contact" className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">

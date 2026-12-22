@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import "@/app/home-paper.css";
+import { siteConfig } from "@/lib/site";
 
 interface CTASectionProps {
   title?: string;
@@ -50,9 +51,9 @@ export function CTASection({ title, description, primaryLabel, primaryHref }: CT
                 <Link href="/contact?offer=free-trial" className="btn">
                   Test us on 3 free jobs
                 </Link>
-                <Link href="/contact" className="lnk">
+                <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                   Book a call →
-                </Link>
+                </a>
               </div>
             </div>
             <div className="st3">
