@@ -99,7 +99,7 @@ export const softwarePages: OfferingBase[] = [
       "Outsourced Sage bookkeepers for UK accountancy firms: reconciliations, VAT returns and month-end in Sage Accounting and Sage 50, reviewed before delivery.",
     hero: {
       eyebrow: "Sage outsourcing",
-      heading: "Outsourced Sage bookkeeping for UK accountancy firms",
+      heading: "Sage bookkeepers for UK accountancy practices",
       subheading:
         "We keep Sage ledgers reconciled and VAT-ready for your clients - in Sage Accounting online, or Sage 50 through your remote access.",
     },
@@ -127,6 +127,9 @@ export const softwarePages: OfferingBase[] = [
       { question: "Do you work in Sage 50 desktop?", answer: "Yes, through secure remote access that you set up, such as a remote desktop or hosted Sage environment, so data stays on your systems." },
       { question: "Can you prepare MTD VAT returns in Sage?", answer: "Yes. We prepare the return from the ledger and flag items that need your judgement before it is submitted." },
       { question: "Can you move clients from Sage to a cloud system?", answer: "We can help tidy up and reconcile the Sage data first, which makes any later move to Xero or QuickBooks far easier." },
+      { question: "What do your Sage bookkeepers do for a practice?", answer: "We reconcile bank and card accounts, post and allocate purchase and sales invoices, prepare MTD VAT returns, post journals and produce monthly reports in Sage Accounting or Sage 50. Every file is checked by a senior reviewer before it comes back to you." },
+      { question: "Do your Sage bookkeepers work in our templates?", answer: "Yes. We follow your chart of accounts, coding rules and review checklist, so the ledger looks as if your own team kept it." },
+      { question: "Can we test your Sage work first?", answer: "Yes. New UK practices get their first 3 jobs free, any service, so you can see the reviewed output before committing." },
     ],
     related: ["bookkeeping", "vat-returns", "year-end-accounts"],
   },
@@ -140,7 +143,7 @@ export const softwarePages: OfferingBase[] = [
       "Outsourced FreeAgent bookkeepers for UK accountancy firms: bank explanations, VAT, Self Assessment and MTD for Income Tax support for sole-trader clients.",
     hero: {
       eyebrow: "FreeAgent outsourcing",
-      heading: "Outsourced FreeAgent bookkeeping for UK firms",
+      heading: "FreeAgent bookkeepers for UK accountancy practices",
       subheading:
         "Ideal for sole traders, contractors and small companies - we keep FreeAgent up to date so VAT, Self Assessment and MTD updates are ready for review.",
     },
@@ -168,6 +171,9 @@ export const softwarePages: OfferingBase[] = [
       { question: "Is FreeAgent suitable for MTD for Income Tax?", answer: "FreeAgent supports Making Tax Digital for Income Tax. We keep clients' records up to date so quarterly updates can be prepared for your review." },
       { question: "Who is FreeAgent best suited to?", answer: "Sole traders, contractors, landlords and small limited companies - the type of clients where high volumes of simple records need a consistent routine." },
       { question: "How do we give you access?", answer: "Through your FreeAgent practice account, so you control which client accounts we can see and can remove access at any time." },
+      { question: "What does an outsourced FreeAgent bookkeeper do for a practice?", answer: "We explain every bank transaction, record bills, expenses and mileage, match sales, prepare VAT returns and keep records ready for Self Assessment and MTD for Income Tax. Your team reviews the work and keeps the client relationship." },
+      { question: "How many FreeAgent clients can you take on?", answer: "FreeAgent work suits volume: many small sole-trader, contractor and landlord files on a regular routine. We agree a monthly or quarterly timetable per client and scale up before VAT quarters and the January Self Assessment peak." },
+      { question: "Can we test your FreeAgent work first?", answer: "Yes. New UK practices get their first 3 jobs free, so you can send three FreeAgent files and judge the reviewed work before deciding." },
     ],
     related: ["bookkeeping", "personal-tax", "vat-returns"],
   },

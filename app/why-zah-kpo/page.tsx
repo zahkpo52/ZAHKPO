@@ -23,13 +23,13 @@ import {
 } from "@/content/why";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Why ZAH: Your Practice Operations Team",
+  title: "Why ZAH: Your Finance Operations Team",
   description:
     "Why UK practices choose ZAH KPO: every job reviewed twice, live status in ZAH Nexus, UK GDPR contracts in writing and capacity to grow without hiring.",
   path: "/why-zah-kpo",
   keywords: [
     "why outsource accounting",
-    "practice operations team",
+    "finance operations team",
     "accounting outsourcing partner",
     "ZAH Nexus",
     "outsourcing for UK accountancy practices",
@@ -63,7 +63,7 @@ export default function WhyZAHKPOPage() {
             <SectionHeading
               align="left"
               eyebrow="Why we are different"
-              title="Typical outsourcing, or practice operations"
+              title="Typical outsourcing, or finance operations"
               description="Both take work off your desk. Only one lets you see it, trust it and grow with it."
             />
           </Reveal>
@@ -80,7 +80,7 @@ export default function WhyZAHKPOPage() {
               </ul>
             </div>
             <div className="theme-navy bg-[#031833] p-7 md:p-8">
-              <h3 className="text-sm font-semibold uppercase tracking-[0.08em] text-[#e5b84a]">ZAH practice operations</h3>
+              <h3 className="text-sm font-semibold uppercase tracking-[0.08em] text-[#e5b84a]">ZAH finance operations</h3>
               <ul className="mt-4">
                 {whyCompare.map(([, zah]) => (
                   <li key={zah} className="flex gap-3 border-t border-white/15 py-3.5 text-foreground">

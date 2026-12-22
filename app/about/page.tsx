@@ -9,11 +9,11 @@ import { mission, vision } from "@/content/about";
 import { founders } from "@/content/team";
 
 export const metadata: Metadata = buildMetadata({
-  title: "About Us – Your Extended Practice Operations Team",
+  title: "About Us – Your Extended Finance Operations Team",
   description:
-    "Meet ZAH KPO: a founder-led practice operations team in Khargone, India, preparing bookkeeping, VAT, year-end, payroll and tax work for UK accounting practices.",
+    "Meet ZAH KPO: a founder-led finance operations team in Khargone, India, preparing bookkeeping, VAT, year-end, payroll and tax work for UK accounting practices.",
   path: "/about",
-  keywords: ["about ZAH KPO", "practice operations team UK", "accounting outsourcing partner UK", "KPO for accountants"],
+  keywords: ["about ZAH KPO", "finance operations team UK", "accounting outsourcing partner UK", "KPO for accountants"],
 });
 
 const crumbs = [{ label: "Home", href: "/" }, { label: "About" }];
@@ -59,7 +59,7 @@ export default function AboutPage() {
         <div className="hero">
           <div>
             <div className="eb">About ZAH KPO</div>
-            <h1 className="serif">A practice operations team, built for UK accountancy firms.</h1>
+            <h1 className="serif">A finance operations team, built for UK accountancy firms.</h1>
             <p className="sub">
               ZAH KPO was founded in 2025. Our team in Khargone, India prepares bookkeeping, VAT,
               year-end, payroll and tax work for UK practices, in their software and to their templates. A
