@@ -6,6 +6,7 @@ import type { OfferingBase } from "@/types/content";
 import { FaqAccordion } from "./faq-section";
 import type { Crumb } from "./breadcrumb";
 import { siteConfig } from "@/lib/site";
+import { PracticeCheckButton } from "@/components/marketing/practice-check";
 
 export interface ReadingItem {
   href: string;
@@ -62,6 +63,10 @@ export function ServiceDetail({
               <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
                 Book a call →
               </a>
+            </div>
+              <div className="pc-launch">
+              <span>Not sure what to hand over first?</span>
+              <PracticeCheckButton source="service_hero" />
             </div>
           </div>
           <div className="jobsheet" aria-label={`${offering.title} checklist`}>

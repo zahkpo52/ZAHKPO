@@ -132,6 +132,7 @@ export const resourceLinks: NavLink[] = [
   { label: "Blog", href: "/blog", description: "Guides on outsourcing, tax and cloud." },
   { label: "ZAH Nexus", href: "/nexus", description: "One workspace for your UK team and ours." },
   { label: "UK GDPR", href: "/gdpr", description: "DPA, IDTA and our client assurance pack." },
+  { label: "Practice Capacity Check", href: "/practice-check", description: "2-minute check: what to outsource first." },
   { label: "Case study", href: "/case-study", description: "How we cleared a UK practice's backlog." },
   { label: "Industries", href: "/industries", description: "Construction, hospitality, property and charities." },
   { label: "Free tools", href: "/free-tools", description: "Calculators, deadlines and sample working papers." },
@@ -157,6 +158,7 @@ export const primaryNav: NavLink[] = [
 
 /** Mobile menu "More" list. */
 export const moreLinks: NavLink[] = [
+  { label: "Practice Capacity Check", href: "/practice-check" },
   { label: "Why ZAH", href: "/why-zah-kpo" },
   { label: "Case study", href: "/case-study" },
   { label: "Blog", href: "/blog" },
@@ -183,6 +185,7 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
   {
     title: "Resources",
     links: [
+      { label: "Practice Capacity Check", href: "/practice-check" },
       { label: "Blog", href: "/blog" },
       { label: "Case study", href: "/case-study" },
       { label: "Industries", href: "/industries" },

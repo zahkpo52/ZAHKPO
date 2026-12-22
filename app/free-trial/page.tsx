@@ -5,6 +5,7 @@ import "../home-paper.css";
 import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
+import { PracticeCheckButton } from "@/components/marketing/practice-check";
 
 export const metadata: Metadata = buildMetadata({
   title: "3 Free Jobs for UK Accounting Practices",
@@ -72,6 +73,11 @@ export default function FreeTrialPage() {
                 Book a call first →
               </a>
             </div>
+            <div className="pc-launch">
+              <span>Not sure what to hand over first?</span>
+              <PracticeCheckButton source="free_trial" />
+            </div>
+
           </div>
           <div className="jobsheet" aria-label="What is included">
             <div className="jh mono">
