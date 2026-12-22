@@ -30,8 +30,8 @@ const gbp = (n: number) =>
   new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 }).format(n);
 
 const included = [
-  "Prepared by a qualified accountant",
-  "Independent second review before it reaches you",
+  "Prepared by a ZAH team member",
+  "Checked by a senior reviewer before it reaches you",
   "Service checklist and working papers in your format",
   "Every job tracked live in ZAH Nexus",
   "UK GDPR data processing agreement",
