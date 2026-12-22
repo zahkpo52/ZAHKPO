@@ -77,15 +77,15 @@ export default function AboutPage() {
           <div className="paper">
             <div className="ph">
               <Image
-                src="/images/office-team.webp"
-                alt="ZAH KPO team members working at their desks in the Khargone delivery centre"
+                src="/images/office/mustafa-cabin.webp"
+                alt="Mustafa Bag, co-founder of ZAH KPO, working at his desk in the Khargone delivery centre"
                 fill
                 priority
                 sizes="(max-width: 900px) 100vw, 520px"
                 style={{ objectFit: "cover" }}
               />
             </div>
-            <div className="cap">Attachment A1 · Our delivery centre in Khargone, India</div>
+            <div className="cap">Attachment A1 · Mustafa Bag, co-founder, at our Khargone office</div>
           </div>
         </div>
       </div>
@@ -180,17 +180,18 @@ export default function AboutPage() {
                 </li>
               </ul>
             </div>
-            <div className="paper" style={{ transform: "rotate(-1deg)" }}>
-              <div className="ph">
-                <Image
-                  src="/images/office-cabin.webp"
-                  alt="A ZAH KPO team member working in a cabin at the Khargone delivery centre"
-                  fill
-                  sizes="(max-width: 900px) 100vw, 640px"
-                  style={{ objectFit: "cover" }}
-                />
-              </div>
-              <div className="cap">Attachment C1 · Khargone delivery centre</div>
+            <div className="gallery">
+              {[
+                ["/images/office-workstations.webp", "Two ZAH KPO team members working on client files at the Khargone office", "C1 · Team at work"],
+                ["/images/office-cabin.webp", "A ZAH KPO team member working in a cabin at the Khargone office", "C2 · Cabin"],
+              ].map(([src, alt, cap]) => (
+                <figure key={src} className="g">
+                  <div className="gi">
+                    <Image src={src} alt={alt} fill sizes="(max-width: 900px) 100vw, 340px" style={{ objectFit: "cover" }} />
+                  </div>
+                  <figcaption>Attachment {cap}</figcaption>
+                </figure>
+              ))}
             </div>
           </div>
         </div>
