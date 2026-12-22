@@ -1,0 +1,154 @@
+/* Homepage "Working Paper" design (Step 3, Dec 2026).
+   Scoped under .wp so it cannot affect other pages. */
+.wp{background:#f6f3ea;color:#16253b;line-height:1.55}
+.wp a{color:inherit}
+.wp .serif{font-family:var(--font-serif)}
+.wp .mono{font-family:"Courier New",ui-monospace,monospace}
+.wp .c{max-width:1240px;margin:0 auto;padding:0 56px}
+.wp .offer{display:block;background:#031833;color:#fff;text-align:center;font-size:14px;padding:9px 16px;text-decoration:none}
+.wp .offer b{color:#e5b84a}.wp .offer u{margin-left:10px;color:#e5b84a}
+.wp .ref{display:flex;justify-content:space-between;gap:20px;padding:10px 0;font-size:12.5px;color:#55657a;border-bottom:1px dashed #c9c2ad}
+.wp .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;padding:52px 0 44px;align-items:center}
+.wp .eb{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#96690f}
+.wp h1{font-size:60px;font-weight:500;line-height:1.05;margin:14px 0 0;color:#16253b}
+.wp .sub{font-size:18px;color:#3a4a60;margin-top:18px;max-width:560px}
+.wp .btn{display:inline-block;background:#031833;color:#fff;font-weight:600;padding:14px 22px;border-radius:6px;text-decoration:none}
+.wp .btn:hover{background:#0b2a52}
+.wp .lnk{font-weight:600;text-decoration:underline;text-underline-offset:6px}
+.wp .ctas{margin-top:26px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.wp .freebox{margin-top:22px;display:flex;gap:16px;align-items:center;background:#fff4d6;border:2px solid #e5b84a;padding:14px 18px;max-width:540px;font-size:14.5px;color:#3a4a60}
+.wp .freebox b{color:#16253b;font-size:17px}
+.wp .freebox .big{font:500 54px/1 var(--font-serif);color:#96690f}
+.wp .paper{position:relative;background:#fff;padding:16px 16px 52px;box-shadow:0 20px 50px rgba(22,37,59,.18);transform:rotate(1.2deg)}
+.wp .paper .ph{position:relative;aspect-ratio:4/3.3;overflow:hidden}
+.wp .paper .cap{position:absolute;left:18px;bottom:16px;font-size:12.5px;color:#55657a}
+.wp .anno{position:absolute;background:#fffdf3;border:1.5px solid #b03a2e;color:#b03a2e;font:700 13px "Courier New",monospace;padding:5px 9px;border-radius:4px;z-index:1}
+.wp .stamp{position:absolute;right:-16px;bottom:38px;transform:rotate(-8deg);border:3px solid #1e7a45;color:#1e7a45;font-weight:800;font-size:15px;letter-spacing:.1em;padding:6px 14px;border-radius:6px;background:rgba(255,255,255,.88);z-index:1}
+.wp .lab{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#96690f;font-weight:700;margin-bottom:10px}
+.wp .index{border:1.5px solid #16253b;background:#fffdf7;margin-bottom:8px}
+.wp .index .h{display:flex;justify-content:space-between;padding:10px 18px;border-bottom:1.5px solid #16253b;font-size:13px}
+.wp .rows{display:grid;grid-template-columns:repeat(3,1fr)}
+.wp .rows a{padding:15px 18px;border-right:1px dashed #c9c2ad;border-bottom:1px dashed #c9c2ad;font-size:15px;text-decoration:none}
+.wp .rows a:hover{background:#fff4d6}
+.wp .rows a b{font-family:"Courier New",monospace;color:#96690f;margin-right:10px}
+.wp section{padding:76px 0;scroll-margin-top:80px}
+.wp .sh{display:flex;align-items:baseline;gap:16px;border-bottom:1.5px solid #16253b;padding-bottom:12px;margin-bottom:30px}
+.wp .sh .l{font:700 15px "Courier New",monospace;color:#96690f;border:1.5px solid #96690f;padding:2px 9px}
+.wp .sh h2{font-size:38px;font-weight:500;margin:0;line-height:1.15}
+.wp .sh .r{margin-left:auto;font-size:12.5px;color:#55657a}
+.wp .lead{font-size:17px;color:#3a4a60;max-width:720px;margin:-12px 0 28px}
+.wp .paperbg{background:#fffdf7;border-top:1px solid #d9d3c2;border-bottom:1px solid #d9d3c2}
+.wp .hi{display:inline-block;font-weight:800;font-size:11px;color:#b03a2e;background:#fbe3e0;padding:2px 8px;border-radius:4px}
+.wp .lo{display:inline-block;font-weight:800;font-size:11px;color:#1e7a45;background:#dff3e6;padding:2px 8px;border-radius:4px}
+.wp .wq{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wp .w{background:#fff;border:1px solid #d9d3c2;padding:22px 24px;position:relative;box-shadow:0 10px 30px rgba(22,37,59,.07)}
+.wp .w .id{font:700 13px "Courier New",monospace;color:#8a97a8}
+.wp .w .fear{font-family:var(--font-serif);font-size:21px;color:#8a3a33;margin:6px 0 10px;text-decoration:line-through;text-decoration-color:rgba(176,58,46,.45)}
+.wp .w .ans{font-size:16.5px;margin:0;color:#16253b}.wp .w .ans b{color:#1e7a45}
+.wp .w .lv{position:absolute;right:20px;top:18px;font-size:12px}
+.wp .more{margin-top:18px;font-size:15px}
+.wp .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.wp .svc a{display:block;padding:22px 0;border-top:1px solid #d9d3c2;text-decoration:none}
+.wp .svc a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.wp .svc h3{margin:0 0 4px;font-size:20px;font-weight:600}
+.wp .svc p{margin:0;color:#3a4a60;font-size:16.5px;line-height:1.6}
+.wp .svc .n{font:700 13px "Courier New",monospace;color:#96690f}
+.wp .tools{margin-top:26px;font-size:14px;color:#55657a}
+.wp .flow{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch}
+.wp .fs{background:#fff;border:1px solid #d9d3c2;padding:22px;display:flex;gap:14px}
+.wp .fs b{font-size:20px;font-family:var(--font-serif);font-weight:600}
+.wp .fs p{margin:8px 0 0;color:#3a4a60;font-size:15.5px}
+.wp .fs u{text-decoration:none;font-weight:700;color:#16253b}
+.wp .fs.you{border:2px solid #1e7a45;background:#f2fbf5}
+.wp .init{flex:none;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;border:2px solid #16253b;font:700 14px "Courier New",monospace}
+.wp .arr{display:grid;place-items:center;font-size:28px;color:#96690f}
+.wp .note{margin-top:22px;border-left:3px solid #b03a2e;padding:6px 0 6px 14px;font-size:15px}
+.wp .nx{background:#031833;color:#fff}
+.wp .nx .sh{border-color:rgba(255,255,255,.3)}.wp .nx .sh h2{color:#fff}.wp .nx .sh .r{color:rgba(255,255,255,.6)}
+.wp .nx .sh .l{color:#e5b84a;border-color:#e5b84a}
+.wp .nx .lead{color:rgba(255,255,255,.78)}
+.wp .nxg{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.wp .nxg ul{list-style:none;padding:0;margin:0}
+.wp .nxg li{padding:12px 0;border-top:1px solid rgba(255,255,255,.12);font-size:16px}
+.wp .nxg li b{color:#e5b84a}
+.wp .nxg .lnk{color:#e5b84a;display:inline-block;margin-top:14px}
+.wp .app{display:flex;background:#f5f6f8;color:#0f1c2e;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);height:360px}
+.wp .side{width:150px;background:#0f1c2e;color:#fff;padding:12px;font-size:11.5px}
+.wp .side div{padding:6px 8px;border-radius:6px;color:rgba(255,255,255,.75)}
+.wp .side .on{background:#1c2e47;color:#fff;outline:1px solid rgba(201,162,39,.5)}
+.wp .main{flex:1;padding:16px}.wp .main h4{margin:0;font-size:18px;font-weight:700}
+.wp .k{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.wp .k div{background:#fff;border:1px solid #e3e6eb;border-radius:8px;padding:8px;font-size:10px;color:#5c6879}
+.wp .k b{display:block;font-size:18px;color:#0f1c2e}
+.wp .pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.wp .col{background:#eef1f5;border-radius:8px;padding:6px;font-size:10px;min-height:170px}
+.wp .col h5{margin:0 0 5px;font-size:10px;color:#5c6879}
+.wp .card{background:#fff;border:1px solid #e3e6eb;border-radius:6px;padding:6px;margin-bottom:5px}
+.wp .card i{display:block;font-style:normal;color:#8a94a3;font-size:9px}
+.wp .shot{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.wp .shot img{display:block;width:100%;height:auto}
+.wp .shot .bar{display:flex;align-items:center;gap:6px;background:#e9edf2;padding:8px 12px;font-size:11.5px;color:#55657a}
+.wp .shot .bar i{width:9px;height:9px;border-radius:50%;background:#c5ccd6}
+.wp .shot .bar span{margin-left:8px}
+.wp .shot.small{width:62%;margin:-70px 0 0 auto;position:relative;border:4px solid #031833}
+.wp .illus{font-size:12px;color:rgba(255,255,255,.6);margin-top:10px}
+.wp .fd{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.wp .f{display:grid;grid-template-columns:170px 1fr;gap:22px;background:#fff;border:1px solid #d9d3c2;padding:20px}
+.wp .f .p{position:relative;aspect-ratio:3/4;overflow:hidden}
+.wp .f h3{margin:0;font-size:22px;font-weight:600}
+.wp .f .r{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#96690f;margin-top:4px}
+.wp .f p{color:#3a4a60;font-size:15px;margin:10px 0 0}
+.wp .proof{margin-top:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.wp .quote{margin:0;background:#fff;border:1px solid #d9d3c2;border-left:4px solid #e5b84a;padding:26px}
+.wp .quote blockquote{margin:0;font-size:21px;line-height:1.45;color:#16253b}
+.wp .quote figcaption{margin-top:14px;font-weight:600;font-size:15px}
+.wp .nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.wp .nums div{background:#fff;border:1px solid #d9d3c2;padding:16px;font-size:14px;color:#3a4a60}
+.wp .nums b{display:block;font-size:34px;font-weight:500;color:#96690f;line-height:1.1}
+.wp .nums div:first-child{grid-column:1/-1}
+.wp .nums small{grid-column:1/-1;font-size:12.5px;color:#55657a}
+.wp .prove{margin-top:28px;background:#fff;border:1.5px solid #16253b;padding:22px 26px;display:grid;grid-template-columns:auto 1fr;gap:10px 28px;align-items:center}
+.wp .prove b{font-family:var(--font-serif);font-size:20px;font-weight:600}
+.wp .prove ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15.5px;color:#3a4a60}
+.wp .prove li::before{content:"✓ ";color:#1e7a45;font-weight:800}
+.wp .sec{display:grid;grid-template-columns:repeat(4,1fr)}
+.wp .sec div{padding:18px;border:1px solid #d9d3c2;border-left:none;background:#fffdf7}
+.wp .sec div:first-child{border-left:1px solid #d9d3c2}
+.wp .sec b{display:block;font-size:15.5px;margin-bottom:4px}.wp .sec span{font-size:14px;color:#3a4a60}
+.wp .secn{font-size:13px;color:#55657a;margin-top:12px}
+.wp .startsec{background:#031833}
+.wp .start{background:#fffdf7;border:3px solid #e5b84a;padding:34px;display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
+.wp .bignum{font:500 110px/.9 var(--font-serif);color:#96690f}
+.wp .start h2{font-size:40px;font-weight:500;margin:0;line-height:1.1}
+.wp .st3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.wp .st3 div{border-top:3px solid #e5b84a;padding-top:10px;font-size:14.5px;color:#3a4a60}
+.wp .st3 b{display:block;color:#16253b;font-size:16px}
+.wp .faqwrap>*{max-width:860px}
+@media (max-width:900px){
+  .wp .c{padding:0 20px}
+  .wp .ref{flex-direction:column;gap:2px}
+  .wp .hero,.wp .nxg,.wp .fd,.wp .start{grid-template-columns:1fr;gap:30px}
+  .wp .hero{padding-top:30px}
+  .wp h1{font-size:40px}
+  .wp .sh{flex-wrap:wrap}.wp .sh h2{font-size:27px}.wp .sh .r{margin-left:0;width:100%}
+  .wp .rows,.wp .svc,.wp .sec,.wp .st3,.wp .wq{grid-template-columns:1fr}
+  .wp .sec div{border-left:1px solid #d9d3c2}
+  .wp .f{grid-template-columns:110px 1fr}
+  .wp section{padding:52px 0}
+  .wp .shot.small{width:80%;margin-top:-30px}
+  .wp .paper{transform:none}.wp .anno{display:none}.wp .stamp{right:8px;bottom:64px}
+  .wp .w .lv{position:static;display:block;margin-top:10px}.wp .w .fear{font-size:19px}
+  .wp .flow{grid-template-columns:1fr}.wp .arr{transform:rotate(90deg);height:34px}
+  .wp .freebox .big{font-size:44px}.wp .offer{font-size:13px}.wp .offer u{display:block;margin:2px 0 0}
+  .wp .bignum{font-size:80px}.wp .start{padding:24px}.wp .start h2{font-size:30px}
+  .wp .proof{margin-top:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.wp .quote{margin:0;background:#fff;border:1px solid #d9d3c2;border-left:4px solid #e5b84a;padding:26px}
+.wp .quote blockquote{margin:0;font-size:21px;line-height:1.45;color:#16253b}
+.wp .quote figcaption{margin-top:14px;font-weight:600;font-size:15px}
+.wp .nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.wp .nums div{background:#fff;border:1px solid #d9d3c2;padding:16px;font-size:14px;color:#3a4a60}
+.wp .nums b{display:block;font-size:34px;font-weight:500;color:#96690f;line-height:1.1}
+.wp .nums div:first-child{grid-column:1/-1}
+.wp .nums small{grid-column:1/-1;font-size:12.5px;color:#55657a}
+.wp .prove,.wp .proof{grid-template-columns:1fr}
+}
