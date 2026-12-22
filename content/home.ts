@@ -16,7 +16,7 @@ export const challenges: { challenge: string; solution: string }[] = [
 /** Case study: helping a UK firm clear its backlog. */
 export const caseStudy = {
   client:
-    "A UK-based accounting firm with 2 partners and 8 staff, serving SME clients on Xero, QuickBooks and Dext.",
+    "A growing UK accountancy practice serving SME clients on cloud accounting software.",
   challenges: [
     "A large backlog of bookkeeping and VAT returns",
     "Delays in monthly management accounts",
@@ -25,7 +25,7 @@ export const caseStudy = {
     "No capacity to onboard new clients",
   ],
   approach: [
-    "Deployed a dedicated offshore bookkeeping team",
+    "Set up a dedicated ZAH bookkeeping team",
     "Standardised processes using SOPs",
     "Managed VAT returns and monthly closing",
     "Handled data extraction with a multi-level review process",
