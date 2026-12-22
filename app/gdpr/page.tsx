@@ -21,7 +21,7 @@ import {
 export const metadata: Metadata = buildMetadata({
   title: "UK GDPR for Outsourcing to India",
   description:
-    "How ZAH KPO covers UK GDPR when you outsource accounting to India: Article 28 DPA, the ICO's IDTA or UK Addendum, transfer risk assessment and a Client Assurance Pack.",
+    "UK GDPR when you outsource accounting to India: Article 28 DPA, the ICO's IDTA or UK Addendum, a transfer risk assessment and a Client Assurance Pack.",
   path: "/gdpr",
   keywords: [
     "UK GDPR outsourcing India",

@@ -9,7 +9,7 @@ import { serviceCategories, services } from "@/content/services";
 export const metadata: Metadata = buildMetadata({
   title: "Outsourced Accounting Services for UK Firms",
   description:
-    "Bookkeeping, year-end accounts, VAT, payroll, tax, management accounts and audit support for UK accountancy practices. Prepared by ZAH, reviewed twice, signed off by you.",
+    "Bookkeeping, year-end, VAT, payroll, tax and audit support for UK accountancy practices. Prepared by ZAH, reviewed twice, signed off by you.",
   path: "/services",
   keywords: ["outsourced accounting services", "audit support outsourcing", "accounting outsourcing UK practices"],
 });

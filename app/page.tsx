@@ -11,7 +11,7 @@ import { founders } from "@/content/team";
 import { clientTestimonials } from "@/content/testimonials";
 
 export const metadata: Metadata = buildMetadata({
-  title: "ZAH KPO | Extended Practice Operations Team for UK Accountants",
+  title: "ZAH KPO | Extended Finance Operations Team for UK Practices",
   absoluteTitle: true,
   description:
     "Prepared by ZAH, reviewed twice, signed off by you: bookkeeping, year-end, VAT, payroll and tax for UK accounting practices. Your first 3 jobs are free.",
@@ -24,7 +24,7 @@ export const metadata: Metadata = buildMetadata({
     "outsourced accounting team",
     "accounting outsourcing India UK GDPR",
     "ZAH Nexus",
-    "practice operations team",
+    "finance operations team",
     "extended practice team UK accountants",
   ],
 });
@@ -136,7 +136,7 @@ export default function HomePage() {
         {/* Hero */}
         <div className="hero">
           <div>
-            <div className="eb">Your Extended Practice Operations Team</div>
+            <div className="eb">Your Extended Finance Operations Team</div>
             <h1 className="serif">Prepared by ZAH. Reviewed twice. Signed off by you.</h1>
             <p className="sub">
               We prepare the routine work for UK accounting practices: bookkeeping, VAT, year-end,

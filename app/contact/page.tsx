@@ -95,7 +95,9 @@ export default function ContactPage() {
               </ul>
               <div className="w card-link gold" style={{ marginTop: 22 }}>
                 <span className="id">Try us first</span>
-                <h3 className="serif">Your first 3 jobs are free</h3>
+                <h2 className="serif" style={{ margin: "6px 0 8px", fontSize: 23, fontWeight: 600 }}>
+                  Your first 3 jobs are free
+                </h2>
                 <p>Any three jobs, across any of our services. No obligation to continue.</p>
                 <Link href="/free-trial" className="lnk">
                   How the free jobs work →

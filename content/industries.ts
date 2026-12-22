@@ -16,9 +16,9 @@ export const industries: Industry[] = [
   {
     slug: "construction-cis",
     name: "Construction and CIS",
-    metaTitle: "Outsourced Accounting for Construction and CIS Clients",
+    metaTitle: "Construction and CIS Accounting for Practices",
     metaDescription:
-      "CIS returns, subcontractor verification, deduction statements and the VAT domestic reverse charge - outsourced support for UK practices with construction clients.",
+      "CIS returns, subcontractor checks, deduction statements and the VAT domestic reverse charge, for UK practices with construction clients.",
     heading: "Construction and CIS work, handled by people who know the scheme",
     intro:
       "Construction clients bring monthly CIS returns, subcontractor checks and the VAT domestic reverse charge on top of the usual books. We prepare it all in your software, ready for you to review and file.",
@@ -46,7 +46,7 @@ export const industries: Industry[] = [
   {
     slug: "restaurants-hospitality",
     name: "Restaurants and takeaways",
-    metaTitle: "Restaurant Bookkeeping and Payroll for UK Practices",
+    metaTitle: "Restaurant Bookkeeping and Payroll Support",
     metaDescription:
       "Restaurant bookkeeping and payroll services for UK accountancy practices: daily takings, card and delivery-app payouts, tips, staff payroll and VAT.",
     heading: "Restaurant and takeaway books that actually reconcile",
@@ -76,7 +76,7 @@ export const industries: Industry[] = [
   {
     slug: "property-landlords",
     name: "Property and landlords",
-    metaTitle: "Outsourced Accounting for Landlord and Property Clients",
+    metaTitle: "Landlord and Property Accounting Support",
     metaDescription:
       "Rental accounts, Making Tax Digital for Income Tax, Self Assessment and property company year-ends - outsourced support for UK practices with landlord clients.",
     heading: "Landlord clients ready for Making Tax Digital",
@@ -106,7 +106,7 @@ export const industries: Industry[] = [
   {
     slug: "charities",
     name: "Charities",
-    metaTitle: "Outsourced Charity Accounts Preparation for UK Practices",
+    metaTitle: "Charity Accounts Preparation for Practices",
     metaDescription:
       "Charity accounts under the Charities SORP, fund accounting and Gift Aid support - outsourced preparation for UK practices with charity clients.",
     heading: "Charity accounts, prepared to the SORP",

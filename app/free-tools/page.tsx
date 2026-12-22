@@ -10,7 +10,7 @@ import { buildMetadata, breadcrumbSchema } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Free Tools for UK Accountancy Practices",
   description:
-    "Free tools for UK accounting firms: a live UK tax deadlines calendar, a year-end deadline calculator, an in-house vs outsourcing cost calculator and sample working papers.",
+    "Free tools for UK accounting firms: a tax deadlines calendar, a year-end deadline calculator, an in-house vs outsourcing cost calculator and sample papers.",
   path: "/free-tools",
   keywords: ["free tools for accountants UK", "UK tax deadline calculator", "cost of hiring an accountant calculator", "sample accounting working papers"],
 });

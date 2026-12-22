@@ -200,7 +200,7 @@ export function TrialOffer() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="trial-pill fixed bottom-[6.25rem] left-5 z-50 inline-flex items-center gap-2 rounded-full border border-[#e5b84a]/50 bg-[#061c3a] py-2 pl-2 pr-4 text-sm font-semibold text-white shadow-[0_14px_40px_-12px_rgba(6,28,58,0.7)] transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e5b84a]"
+        className="trial-pill fixed bottom-[6.25rem] left-5 z-50 hidden sm:inline-flex items-center gap-2 rounded-full border border-[#e5b84a]/50 bg-[#061c3a] py-2 pl-2 pr-4 text-sm font-semibold text-white shadow-[0_14px_40px_-12px_rgba(6,28,58,0.7)] transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e5b84a]"
       >
         <span className="relative grid size-8 place-items-center rounded-full bg-[#e5b84a] text-[#0b1a33]">
           <Gift className="size-4" aria-hidden="true" />

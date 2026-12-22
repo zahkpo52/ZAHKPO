@@ -51,7 +51,7 @@ export function RiskRegister() {
             key={w.id}
             className="grid grid-cols-[44px_1fr] gap-x-3 gap-y-2 border-b border-dashed border-[#d6dae0] py-3.5 pr-4 pl-7 text-[13.5px] leading-relaxed md:grid-cols-[44px_1.2fr_70px_2fr_1.1fr_64px] md:gap-y-0"
           >
-            <span className="text-[#8a97a8]">{w.id}</span>
+            <span className="text-[#5f6c7d]">{w.id}</span>
             <span className="font-sans font-semibold">{w.risk}</span>
             <span className="col-start-2 md:col-start-auto">
               <span className="mr-2 font-sans text-[11px] text-[#55657a] md:hidden">Before</span>

@@ -8,7 +8,7 @@ import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "3 Free Jobs for UK Accounting Practices",
   description:
-    "New to ZAH KPO? Your first 3 jobs are free, across any of our services. Prepared, reviewed twice and tracked in ZAH Nexus, so you can judge the work before you pay.",
+    "New to ZAH KPO? Your first 3 jobs are free, any service. Prepared, reviewed twice and tracked in ZAH Nexus, so you judge the work before you pay.",
   path: "/free-trial",
   keywords: ["free trial accounting outsourcing", "outsourced bookkeeping free trial UK", "try outsourcing accounting free"],
 });

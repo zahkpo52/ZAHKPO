@@ -10,9 +10,9 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { buildMetadata, breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "In-House vs Outsourcing Cost Calculator for UK Accountants",
+  title: "In-House vs Outsourced Cost Calculator",
   description:
-    "Work out what a new accountant really costs a UK practice - salary, employer NIC, pension, recruitment, overheads and chargeable hours - and compare it with outsourcing.",
+    "What a new accountant really costs a UK practice: salary, employer NIC, pension, recruitment, overheads and chargeable hours, compared with outsourcing.",
   path: "/in-house-cost-calculator",
   keywords: ["cost of hiring an accountant UK", "in-house vs outsourcing accounting", "employer cost calculator UK practice", "outsourced accounting cost"],
 });

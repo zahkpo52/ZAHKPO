@@ -151,7 +151,7 @@ export const primaryNav: NavLink[] = [
   { label: "How we work", href: "/how-we-work" },
   { label: "Services", href: "/services" },
   { label: "ZAH Nexus", href: "/nexus" },
-  { label: "Security", href: "/security" },
+  { label: "Security & quality", href: "/security" },
   { label: "About", href: "/about" },
 ];
 

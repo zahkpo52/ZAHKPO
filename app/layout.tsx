@@ -31,7 +31,7 @@ const serif = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Extended Practice Operations Team for UK Accountants`,
+    default: `${siteConfig.name} | Extended Finance Operations Team for UK Practices`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   creator: siteConfig.name,
   keywords: [
     "accounting outsourcing",
-    "practice operations team",
+    "finance operations team",
     "accountancy firm outsourcing",
     "bookkeeping outsourcing",
     "payroll outsourcing",
@@ -52,13 +52,13 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "/",
     siteName: siteConfig.name,
-    title: `${siteConfig.name} | Extended Practice Operations Team for UK Accountants`,
+    title: `${siteConfig.name} | Extended Finance Operations Team for UK Practices`,
     description: siteConfig.description,
     images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} | Extended Practice Operations Team for UK Accountants`,
+    title: `${siteConfig.name} | Extended Finance Operations Team for UK Practices`,
     description: siteConfig.description,
     images: [defaultOgImage.url],
   },
