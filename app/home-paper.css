@@ -196,3 +196,9 @@
 .wp .card-link:hover{border-color:#16253b}
 .wp .card-link.gold{background:#fff4d6;border-color:#e5b84a}
 @media (max-width:900px){.wp .svc.four{grid-template-columns:1fr}.wp .jobsheet{transform:none}}
+.wp .screens{display:grid;gap:26px}
+.wp .screens figure{margin:0}
+.wp .never{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.15)}
+.wp .never li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:18px;color:#fff}
+.wp .never li span{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.1);color:#f0a8a0;font-weight:800;font-size:13px}
+.wp .svc .pr .ticks{margin-top:8px}
