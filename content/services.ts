@@ -111,7 +111,7 @@ export const services: Service[] = [
       { question: "How quickly after month-end can we have packs?", answer: "We agree a fixed timetable up front and deliver to it - typically within a few working days of receiving complete data." },
       { question: "Can you match our existing report format?", answer: "Yes. We replicate your house template and KPIs so clients see a seamless, consistent pack." },
       { question: "Can you work to our existing reporting pack?", answer: "Yes. We build each client's pack to your layout, KPIs and commentary style, so the reports go out under your name looking the way your clients expect." },
-      { question: "Which accounting software do you use?", answer: "We work in the software you and your clients already use, including Xero, QuickBooks, Sage and FreeAgent, with Power BI for dashboards where it helps." },
+      { question: "Which accounting software do you use?", answer: "We work in the software you and your clients already use, including Xero, QuickBooks, Sage and FreeAgent." },
     ],
     related: ["year-end-accounts", "bookkeeping", "vat-returns"],
   },

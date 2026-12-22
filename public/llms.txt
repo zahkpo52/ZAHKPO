@@ -1,14 +1,14 @@
 # ZAH KPO
 
-> ZAH KPO (Zah Professional Services Private Limited) is the extended practice operations team for UK accountancy firms ("Your Extended Practice Operations Team - helping UK accounting practices grow beyond capacity"). It runs the operations behind a practice rather than acting as a traditional outsourcing vendor. Qualified accountants in Khargone, India prepare bookkeeping, year-end accounts, VAT returns, payroll, CIS, corporation tax and Self Assessment work inside the firm's own software. Every job is prepared, then reviewed by a second accountant, and tracked in ZAH Nexus, ZAH's own workflow platform where the UK team can log in. Founded 2025; founder-led by Husain Sangam (Chartered Accountant) and Mustafa Bag (B.Com, ACCA part-qualified).
+> ZAH KPO (Zah Professional Services Private Limited) is the extended practice operations team for UK accountancy firms ("Your Extended Practice Operations Team - helping UK accounting practices grow beyond capacity"). It runs the operations behind a practice rather than acting as a traditional outsourcing vendor. Our team in Khargone, India prepares bookkeeping, year-end accounts, VAT returns, payroll, CIS, corporation tax and Self Assessment work inside the firm's own software. Every job is prepared, then reviewed by a second accountant, and tracked in ZAH Nexus, ZAH's own workflow platform where the UK team can log in. Founded 2025; founder-led by Husain Sangam (Chartered Accountant) and Mustafa Bag (B.Com, ACCA part-qualified).
 
 Key facts:
 - Who it serves: UK accountancy practices and bookkeeping firms (not businesses directly).
 - Services: bookkeeping, year-end accounts (FRS 102 / FRS 105), management accounts, VAT returns (Making Tax Digital), payroll, CIS returns, corporation tax (CT600), personal tax / Self Assessment, MTD for Income Tax, iXBRL tagging, audit support, CFO advisory.
-- Software: Xero, QuickBooks, Sage, FreeAgent, Dext, Hubdoc, Power BI.
+- Software: Xero, QuickBooks, Sage, FreeAgent, Dext, Hubdoc.
 - Pricing: flexible - per hour (indicatively £10-£16), a fixed price per job (e.g. VAT return £25-£60, small-company year-end accounts and CT600 £150-£350, Self Assessment £50-£120), or a dedicated full-time accountant (£1,100-£1,800 a month). Exact quotes follow a short discovery call. Pricing calculator: https://www.zahkpo.com/pricing-calculator/
 - Free trial: UK accounting firms new to ZAH KPO get their first three jobs free, any service.
-- Quality: two-level review (preparer and independent reviewer) and founder review; service checklists; review points logged and closed in ZAH Nexus.
+- Quality: two-level review (preparer and senior reviewer); service checklists; review points logged and closed in ZAH Nexus.
 - Results published on the site: 5,000+ hours delivered for UK firms, 99% of jobs on time, 100% of VAT returns submitted on time and no penalties on returns prepared.
 - UK GDPR: Article 28 data processing agreement, the ICO International Data Transfer Agreement or UK Addendum, a UK-to-India transfer risk assessment, sub-processor schedule and a Client Assurance Pack shared under NDA. Breach notice to the firm within 24 hours where practicable.
 - Security: named accounts and MFA, encrypted company laptops only, USB storage blocked, Microsoft 365 with SPF/DKIM/DMARC and audit logs kept 180 days, client data never put into free AI tools.

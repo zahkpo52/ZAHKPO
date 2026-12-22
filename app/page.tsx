@@ -83,7 +83,7 @@ const comparison: [string, string, string][] = [
 const results = [
   { value: 100, suffix: "%", label: "VAT returns submitted on time" },
   { value: 0, suffix: "", label: "Penalties on returns we prepared" },
-  { value: 35, suffix: "%", label: "Less processing time for a UK client firm" },
+  { value: 99, suffix: "%", label: "Jobs delivered on time" },
   { value: 24, suffix: "hr", label: "Typical response time to your queries" },
 ];
 
@@ -733,7 +733,7 @@ export default function HomePage() {
               {[
                 "Save time, reduce cost and grow with confidence",
                 "Clear SOPs and multi-level review on every engagement",
-                "AI-assisted speed with qualified accountant review",
+                "AI-assisted speed with senior review on every job",
                 "GDPR-aligned practices you can rely on",
               ].map((point) => (
                 <li key={point} className="flex gap-3 text-muted-foreground">
@@ -803,8 +803,8 @@ export default function HomePage() {
               <SectionHeading
                 align="left"
                 eyebrow="Leadership"
-                title="Led by qualified professionals"
-                description="ZAH is run by its founders, who stay close to every engagement and review the work that goes back to your firm."
+                title="Founder-led"
+                description="ZAH is run by its founders: a Chartered Accountant and an ACCA part-qualified accountant with UK practice experience."
               />
             </Reveal>
             <Button asChild variant="secondary" className="shrink-0">

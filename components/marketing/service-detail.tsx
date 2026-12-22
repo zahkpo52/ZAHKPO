@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Phone, type LucideIcon } from "lucide-react";
+import { ArrowRight, MessageCircle, type LucideIcon } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -58,9 +58,9 @@ export function ServiceDetail({
           </Link>
         </Button>
         <Button asChild size="lg" variant="outline">
-          <a href={`tel:${siteConfig.contact.khOffice.phoneHref}`}>
-            <Phone className="size-4" aria-hidden="true" />
-            Call us now
+          <a href={`https://wa.me/${siteConfig.contact.ukOffice.phoneHref.replace("+", "")}`} target="_blank" rel="noopener noreferrer">
+            <MessageCircle className="size-4" aria-hidden="true" />
+            WhatsApp us
           </a>
         </Button>
       </PageHero>
