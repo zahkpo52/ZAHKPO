@@ -75,8 +75,8 @@ export function ServiceDetail({
               <div className="sa-note" role="note">
                 <b>January Self Assessment capacity</b>
                 <p>
-                  The 31 January deadline for 2025&ndash;26 online returns is close. We&apos;re taking on
-                  Self Assessment preparation for UK practices this January. You send the records, we
+                  The 31 January deadline for 2025&ndash;26 online returns is close. We have limited
+                  spaces left for Self Assessment preparation for UK practices this January. You send the records, we
                   prepare the return in your software with a working paper and one clear query list, and
                   you review and file. Your first 3 jobs are free.
                 </p>
