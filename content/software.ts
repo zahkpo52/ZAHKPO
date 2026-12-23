@@ -12,12 +12,12 @@ export const softwarePages: OfferingBase[] = [
     title: "Xero",
     icon: Cloud,
     summary: "Bookkeeping, VAT and month-end work done directly in your clients' Xero files.",
-    metaTitle: "Xero Bookkeeping Outsourcing for UK Firms",
+    metaTitle: "Xero Bookkeepers for UK Accountancy Firms",
     metaDescription:
       "Outsourced Xero bookkeeping for UK accountancy firms: reconciliations, bills, MTD VAT returns and month-end, reviewed before it reaches you.",
     hero: {
       eyebrow: "Xero outsourcing",
-      heading: "Outsourced Xero bookkeeping for UK accountancy firms",
+      heading: "Xero bookkeepers for UK accountancy practices",
       subheading:
         "We work directly in your clients' Xero organisations - reconciling, coding, preparing VAT and month-end - so your team only reviews.",
     },
@@ -45,6 +45,9 @@ export const softwarePages: OfferingBase[] = [
       { question: "How do we give you access to Xero?", answer: "You invite our team member as a user in each client's Xero organisation with the role you choose. Access stays under your control and can be removed at any time." },
       { question: "Do you use Dext or Hubdoc with Xero?", answer: "Yes. We work with Dext and Hubdoc to capture bills and receipts and publish them into Xero for coding and matching." },
       { question: "Can you file VAT returns from Xero?", answer: "We prepare the VAT return in Xero and flag anything that needs your judgement. Submission is made by your firm, or by us on your instruction." },
+      { question: "What does an outsourced Xero bookkeeper do for a practice?", answer: "We reconcile bank feeds, capture and code bills, match sales receipts, prepare MTD VAT returns and post month-end journals in your clients' Xero organisations. Every file is checked by a senior reviewer before it comes back to you, and the client relationship stays with your practice." },
+      { question: "Do your Xero bookkeepers follow our coding and templates?", answer: "Yes. We follow your chart of accounts, bank rules, tracking categories and review checklist, so the file looks as if your own team kept it." },
+      { question: "Can we test your Xero work first?", answer: "Yes. New UK practices get their first 3 jobs free, any service, so you can send three Xero files and judge the reviewed work before deciding." },
     ],
     related: ["bookkeeping", "vat-returns", "management-accounts"],
   },
@@ -53,12 +56,12 @@ export const softwarePages: OfferingBase[] = [
     title: "QuickBooks",
     icon: Cloud,
     summary: "Reconciliations, coding, VAT and reporting inside QuickBooks Online.",
-    metaTitle: "QuickBooks Outsourcing for UK Accountants",
+    metaTitle: "QuickBooks Bookkeepers for UK Accountancy Firms",
     metaDescription:
       "Outsourced QuickBooks Online bookkeeping for UK accountancy firms: bank rules, reconciliations, MTD VAT and month-end reports, reviewed every time.",
     hero: {
       eyebrow: "QuickBooks outsourcing",
-      heading: "Outsourced QuickBooks bookkeeping for UK firms",
+      heading: "QuickBooks bookkeepers for UK accountancy practices",
       subheading:
         "From bank rules to MTD VAT returns, we keep your clients' QuickBooks Online files clean and current - ready for your review.",
     },
@@ -86,6 +89,9 @@ export const softwarePages: OfferingBase[] = [
       { question: "How do we give you access to QuickBooks?", answer: "Through your QuickBooks Online Accountant account or by inviting us as a user on each client file. You stay in control of who has access." },
       { question: "How do you handle Stripe, SumUp and PayPal payouts?", answer: "We check open invoices first. Where a payout pays an existing invoice, we receive it against the invoice and post the fee to bank charges, so sales and VAT are not counted twice." },
       { question: "Do you work in QuickBooks Desktop?", answer: "Our team works mainly in QuickBooks Online. Talk to us if some of your clients are still on desktop software." },
+      { question: "What does an outsourced QuickBooks bookkeeper do for a practice?", answer: "We categorise and reconcile bank feeds, keep bank rules tidy, post and match supplier bills and customer receipts, match card-provider payouts, prepare MTD VAT returns and produce monthly reports. Every file is checked by a senior reviewer before it comes back to you." },
+      { question: "Do your QuickBooks bookkeepers follow our chart of accounts?", answer: "Yes. We follow your chart of accounts, classes, bank rules and review checklist, so the file looks as if your own team kept it." },
+      { question: "Can we test your QuickBooks work first?", answer: "Yes. New UK practices get their first 3 jobs free, any service, so you can send three QuickBooks files and judge the reviewed work before deciding." },
     ],
     related: ["bookkeeping", "vat-returns", "payroll"],
   },

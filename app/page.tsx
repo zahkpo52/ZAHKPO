@@ -470,6 +470,9 @@ export default function HomePage() {
             ZAH is working towards ISO 9001 and ISO 27001. We are not certified yet and say so.{" "}
             <Link href="/security" className="lnk">
               Security details →
+            </Link>{" "}
+            <Link href="/blog/outsourcing-accounting-to-india-uk-gdpr-checklist" className="lnk">
+              UK GDPR checklist for outsourcing to India →
             </Link>
           </p>
         </div>
