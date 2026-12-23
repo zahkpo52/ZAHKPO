@@ -249,7 +249,7 @@ function score(a: Answers) {
   if (one("when") === "now" || one("when") === "deadline") deadline += 1;
 
   let review = 0;
-  if (one("review") === "owner") review += 3;
+  if (one("review") === "owner") review += 4;
   if (one("review") === "sometimes") review += 2;
   if (one("review") === "rushed") review += 4;
   if (one("team") === "solo") review += 1;
@@ -509,7 +509,9 @@ export function PracticeCheck({ onClose, source = "page" }: { onClose?: () => vo
                 ))}
               </ol>
               <p className="pc-note">
-                {sw.length ? `We work directly in ${sw.join(", ")}, to your templates. ` : "We work in your software, to your templates. "}
+                {sw.length
+                  ? `We work directly in ${sw.length > 1 ? `${sw.slice(0, -1).join(", ")} and ${sw[sw.length - 1]}` : sw[0]}, to your templates. `
+                  : "We work in your software, to your templates. "}
                 {s.review !== "Low"
                   ? "A senior reviewer checks every job before it reaches you, so your review becomes a final sign-off rather than a rework. "
                   : ""}
