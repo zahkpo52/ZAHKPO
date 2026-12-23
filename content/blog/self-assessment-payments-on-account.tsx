@@ -20,7 +20,8 @@ export default function Body() {
         Every January some clients are surprised by a Self Assessment bill that looks far bigger
         than the tax on their profits. The reason is usually payments on account. Here is how they
         work, using the rules and examples on GOV.UK, so your team can explain the January figure
-        before the client sees it.
+        before the client sees it. (Short of hands this January? See our{" "}
+        <Link href="/services/personal-tax/">Self Assessment preparation</Link> support for practices.)
       </p>
 
       <h2>What payments on account are</h2>

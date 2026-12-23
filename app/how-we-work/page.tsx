@@ -262,6 +262,11 @@ export default function HowWeWorkPage() {
                   How we protect your data →
                 </Link>
               </p>
+              <p className="more">
+                <Link href="/blog/outsourcing-accounting-to-india-uk-gdpr-checklist" className="lnk">
+                  UK GDPR checklist for outsourcing to India →
+                </Link>
+              </p>
             </div>
             <div>
               <FaqAccordion items={faqs} idPrefix="how" />

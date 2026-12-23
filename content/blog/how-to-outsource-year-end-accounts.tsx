@@ -20,7 +20,8 @@ export default function Body() {
         Year-end work is where most UK practices feel the capacity squeeze first. The deadlines are
         fixed, the volume arrives in waves and every set needs a qualified eye. Outsourcing
         preparation can take the pressure off - but only if it is set up properly. Here is how to do
-        it well.
+        it well. (If you are already comparing providers, see how our{" "}
+        <Link href="/services/year-end-accounts/">year-end accounts outsourcing</Link> service works.)
       </p>
 
       <h2>1. Start with the right jobs</h2>

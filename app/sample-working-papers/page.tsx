@@ -67,6 +67,21 @@ const standards = [
   ["Two sign-offs", "Prepared, then checked by a senior reviewer at ZAH before it reaches your partner."],
 ];
 
+const faqs = [
+  {
+    q: "What are accounting working papers?",
+    a: "Working papers are the schedules behind a set of accounts or a return. They show where each figure comes from, the adjustments made and why, and the review points raised, so a reviewer can check the work without redoing it.",
+  },
+  {
+    q: "What should a UK year-end working paper file include?",
+    a: "Typically a lead schedule for each balance sheet and profit and loss area, bank and control account reconciliations, a fixed asset register, accruals and prepayments, a tax computation, and a list of queries and review points with their status.",
+  },
+  {
+    q: "Can ZAH prepare working papers in our own templates?",
+    a: "Yes. We work in your software and to your templates, so the papers look like your own team's work and slot straight into your review. These samples show our default format for practices that do not have one.",
+  },
+];
+
 export default function SampleWorkingPapersPage() {
   return (
     <>
@@ -88,6 +103,15 @@ export default function SampleWorkingPapersPage() {
                 url: `https://www.zahkpo.com${p.file}`,
                 isAccessibleForFree: true,
               },
+            })),
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
             })),
           },
         ]}
@@ -153,6 +177,22 @@ export default function SampleWorkingPapersPage() {
               <div key={k} className="border-t border-border py-5">
                 <dt className="font-semibold text-foreground">{k}</dt>
                 <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </Container>
+      </Section>
+
+      <Section>
+        <Container>
+          <Reveal>
+            <SectionHeading align="left" eyebrow="Questions" title="About working papers" />
+          </Reveal>
+          <dl className="mt-10 grid gap-x-10 md:grid-cols-3">
+            {faqs.map((f) => (
+              <div key={f.q} className="border-t border-border py-5">
+                <dt className="font-semibold text-foreground">{f.q}</dt>
+                <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">{f.a}</dd>
               </div>
             ))}
           </dl>
