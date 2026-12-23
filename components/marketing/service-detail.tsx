@@ -22,6 +22,7 @@ export interface RelatedItem {
 }
 
 const TRIAL_HREF = "/contact?offer=free-trial";
+const SA_NOTICE_UNTIL = Date.UTC(2027, 1, 1);
 
 export function ServiceDetail({
   offering,
@@ -35,6 +36,8 @@ export function ServiceDetail({
   reading?: ReadingItem[];
 }) {
   const code = offering.slug.toUpperCase().replace(/-/g, "");
+  // Seasonal box on the personal tax page; hidden automatically on builds from 1 Feb 2027.
+  const showSaNotice = offering.slug === "personal-tax" && Date.now() < SA_NOTICE_UNTIL;
   return (
     <div className="wp">
       <div className="c">
@@ -68,6 +71,25 @@ export function ServiceDetail({
               <span>Not sure what to hand over first?</span>
               <PracticeCheckButton source="service_hero" />
             </div>
+            {showSaNotice ? (
+              <div className="sa-note" role="note">
+                <b>January Self Assessment capacity</b>
+                <p>
+                  The 31 January deadline for 2025&ndash;26 online returns is close. We&apos;re taking on
+                  Self Assessment preparation for UK practices this January. You send the records, we
+                  prepare the return in your software with a working paper and one clear query list, and
+                  you review and file. Your first 3 jobs are free.
+                </p>
+                <div className="ctas">
+                  <Link href={TRIAL_HREF} className="btn">
+                    Start your free trial
+                  </Link>
+                  <a href={siteConfig.bookingUrl} className="lnk" target="_blank" rel="noopener noreferrer">
+                    Book a 15-minute call →
+                  </a>
+                </div>
+              </div>
+            ) : null}
           </div>
           <div className="jobsheet" aria-label={`${offering.title} checklist`}>
             <div className="jh mono">
