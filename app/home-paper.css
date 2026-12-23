@@ -280,6 +280,9 @@
 @media (max-width:640px){
   .wp .pc h2{font-size:25px}
   .wp .pc-meters,.wp .pc-worries{grid-template-columns:1fr}
+  .wp .pc-meter{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;padding:10px 12px}
+  .wp .pc-meter b{font-size:18px;margin:0}
+  .wp .pc-meter i{grid-column:1/-1}
   .wp .pc-dialog{padding:24px 16px 18px}
   .wp.pc-overlay{padding:0}
   .wp .pc-dialog{border-radius:0;min-height:100%}
