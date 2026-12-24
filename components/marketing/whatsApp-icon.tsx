@@ -17,6 +17,7 @@ const WhatsAppIcon = ({
         <Link
             href={`https://wa.me/${siteConfig.contact.ukOffice.phoneHref.replace("+", "")}?text=Hi ZAH KPO, I would like to know more about your services.`}
             aria-label={label}
+            data-wa-float=""
             target="_blank"
             rel="noreferrer"
             className={cn(
@@ -37,4 +38,4 @@ const WhatsAppIcon = ({
     );
 };
 
-export default WhatsAppIcon;
+export default WhatsAppIcon;
