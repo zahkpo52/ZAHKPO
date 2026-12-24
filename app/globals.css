@@ -453,21 +453,28 @@
 
 /* Welcome card from Mustafa */
 .mw{position:fixed;right:20px;bottom:96px;z-index:60;display:flex;flex-direction:column;align-items:flex-end;font-family:inherit}
-.mw-card{position:relative;width:340px;max-width:calc(100vw - 32px);margin-top:58px;padding:64px 18px 16px;background:#fff;color:#16253b;border:1px solid #e3e7ee;border-radius:20px;box-shadow:0 24px 60px rgba(10,29,60,.32);animation:mw-up .6s cubic-bezier(.2,1.25,.3,1) both}
+.mw-card{position:relative;width:340px;max-width:calc(100vw - 32px);margin-top:150px;padding:30px 18px 16px;color:#16253b;border-radius:20px;box-shadow:0 24px 60px rgba(10,29,60,.32);animation:mw-up .6s cubic-bezier(.2,1.25,.3,1) both}
+.mw-card::before{content:"";position:absolute;inset:0;z-index:1;border-radius:20px;background:#fff;border:1px solid #e3e7ee}
+.mw-card>*{position:relative;z-index:2}
+.mw-card>.mw-fig{position:absolute;z-index:0}
+.mw-card>.mw-x{position:absolute}
 @keyframes mw-up{from{transform:translateY(120%);opacity:0}to{transform:none;opacity:1}}
-.mw-face{position:absolute;left:50%;top:-58px;width:116px;height:116px;margin-left:-58px;border-radius:50%;border:4px solid #e5b94e;background:#fff;box-shadow:0 14px 30px rgba(10,29,60,.3);overflow:hidden;animation:mw-pop .7s cubic-bezier(.2,1.6,.4,1) .35s both,mw-nod 1.2s ease-in-out 1.2s 2}
-.mw-face img{width:100%;height:100%;object-fit:cover;display:block}
-@keyframes mw-pop{from{transform:translateY(40px) scale(.4) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
-@keyframes mw-nod{25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
-.mw-hand{position:absolute;left:50%;top:-30px;margin-left:44px;z-index:2;font-size:44px;line-height:1;transform-origin:70% 80%;filter:drop-shadow(0 4px 6px rgba(10,29,60,.25));animation:mw-handin .5s cubic-bezier(.2,1.6,.4,1) .9s both,mw-wave 1.6s ease-in-out 1.4s 2}
-@keyframes mw-handin{from{transform:translate(-30px,30px) scale(.3);opacity:0}to{transform:none;opacity:1}}
+.mw-fig{left:50%;top:-150px;width:170px;height:170px;margin-left:-85px;pointer-events:none;animation:mw-figup .8s cubic-bezier(.2,1.4,.4,1) .3s both}
+.mw-fig img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 10px 18px rgba(10,29,60,.25));animation:mw-lean 3s ease-in-out 1.4s 2}
+@keyframes mw-figup{from{transform:translateY(120px);opacity:0}to{transform:none;opacity:1}}
+@keyframes mw-lean{50%{transform:rotate(-3deg) translateY(-3px)}}
+.mw-hand{position:absolute;left:-40px;top:58px;font-size:46px;line-height:1;transform-origin:70% 85%;filter:drop-shadow(0 4px 6px rgba(10,29,60,.25));animation:mw-handin .5s cubic-bezier(.2,1.6,.4,1) 1s both,mw-wave 1.6s ease-in-out 1.5s 3}
+@keyframes mw-handin{from{transform:translate(30px,30px) scale(.3);opacity:0}to{transform:none;opacity:1}}
 @keyframes mw-wave{0%,100%{transform:rotate(0)}15%{transform:rotate(18deg)}30%{transform:rotate(-10deg)}45%{transform:rotate(16deg)}60%{transform:rotate(-6deg)}75%{transform:rotate(10deg)}}
-.mw-x{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;border-radius:50%;background:#f1f3f7;color:#3b4a60;font-size:24px;line-height:1;cursor:pointer}
+.mw-x{right:6px;top:6px;width:44px;height:44px;border:0;border-radius:50%;background:#f1f3f7;color:#3b4a60;font-size:24px;line-height:1;cursor:pointer}
 .mw-x:focus-visible,.mw a:focus-visible,.mw-bubble:focus-visible{outline:3px solid #e5b94e;outline-offset:2px}
 .mw-name{margin:0;text-align:center;font-weight:700;font-size:17px;line-height:1.2}
 .mw-role{margin:2px 0 0;text-align:center;font-size:13px;color:#5f6c7d}
 .mw-msg{margin:12px 0;min-height:48px;padding:10px 12px;border-radius:14px;background:#f3f5f9;font-size:15px;line-height:1.5}
 .mw-msg p{margin:0}.mw-msg b{color:#0a1d3c}
+.mw-msg2{margin:-4px 0 12px;padding:10px 12px;border-radius:14px;background:#0a1d3c;color:#fff;font-size:14.5px;line-height:1.5;animation:mw-pop2 .35s ease-out both}
+.mw-msg2 b{color:#e5b94e}
+@keyframes mw-pop2{from{transform:translateY(6px);opacity:0}to{transform:none;opacity:1}}
 .mw-typing{display:flex;gap:5px;padding:8px 2px}
 .mw-typing i{width:8px;height:8px;border-radius:50%;background:#9aa6b8;animation:mw-dots 1s infinite}
 .mw-typing i:nth-child(2){animation-delay:.15s}.mw-typing i:nth-child(3){animation-delay:.3s}
@@ -478,7 +485,8 @@
 .mw-p{background:#0a1d3c;color:#fff}
 .mw-s{background:#fff;color:#0a1d3c;border:1.5px solid #cfd6e2}
 .mw-note{margin:10px 0 0;text-align:center;font-size:12.5px;color:#5f6c7d}
-.mw-bubble{width:60px;height:60px;padding:0;border:3px solid #e5b94e;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(10,29,60,.3);cursor:pointer;animation:mw-pop .4s ease-out both}
+.mw-bubble{width:60px;height:60px;padding:0;border:3px solid #e5b94e;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(10,29,60,.3);cursor:pointer;animation:mw-figup .4s ease-out both}
 .mw-bubble img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
 @media (max-width:639px){.mw{right:12px;bottom:88px}.mw-card{max-width:calc(100vw - 24px)}}
-@media (prefers-reduced-motion:reduce){.mw-card,.mw-face,.mw-hand,.mw-typing i,.mw-bubble{animation:none}}
+@media (max-height:760px){.mw{bottom:80px}.mw-card{margin-top:112px;padding-top:22px}.mw-fig{top:-112px;width:128px;height:128px;margin-left:-64px}.mw-hand{font-size:36px;left:-32px;top:42px}.mw-msg{font-size:14px;margin:8px 0}.mw-msg2{font-size:13.5px}}
+@media (prefers-reduced-motion:reduce){.mw-card,.mw-fig,.mw-fig img,.mw-hand,.mw-typing i,.mw-bubble,.mw-msg2{animation:none}}
