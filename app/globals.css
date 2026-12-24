@@ -488,5 +488,6 @@
 .mw-bubble{width:60px;height:60px;padding:0;border:3px solid #e5b94e;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(10,29,60,.3);cursor:pointer;animation:mw-figup .4s ease-out both}
 .mw-bubble img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
 @media (max-width:639px){.mw{right:12px;bottom:88px}.mw-card{max-width:calc(100vw - 24px)}}
-@media (max-height:760px){.mw{bottom:80px}.mw-card{margin-top:112px;padding-top:22px}.mw-fig{top:-112px;width:128px;height:128px;margin-left:-64px}.mw-hand{font-size:36px;left:-32px;top:42px}.mw-msg{font-size:14px;margin:8px 0}.mw-msg2{font-size:13.5px}}
+@media (max-height:960px){.mw{bottom:84px}.mw-card{margin-top:112px;padding-top:22px}.mw-fig{top:-112px;width:128px;height:128px;margin-left:-64px}.mw-hand{font-size:36px;left:-32px;top:42px}.mw-msg{font-size:14px;margin:8px 0;padding:8px 10px}.mw-msg2{font-size:13.5px;padding:8px 10px;margin-bottom:10px}.mw-note{margin-top:6px}}
+@media (max-height:740px){.mw{bottom:76px}.mw-card{margin-top:92px}.mw-fig{top:-92px;width:104px;height:104px;margin-left:-52px}.mw-hand{font-size:30px;left:-26px;top:34px}.mw-role,.mw-note{display:none}.mw-msg{font-size:13.5px;line-height:1.45}.mw-msg2{font-size:13px;line-height:1.45}.mw-acts a{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.mw-card,.mw-fig,.mw-fig img,.mw-hand,.mw-typing i,.mw-bubble,.mw-msg2{animation:none}}
