@@ -12,6 +12,7 @@ import { siteConfig } from "@/lib/site";
 import WhatsAppIcon from "@/components/marketing/whatsApp-icon";
 import { ConsentScripts } from "@/components/consent/consent-scripts";
 import { TrialOffer } from "@/components/marketing/trial-offer";
+import { WelcomeCard } from "@/components/marketing/welcome-card";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -102,6 +103,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Footer />
         <ConsentScripts />
         <TrialOffer />
+        <WelcomeCard />
       </body>
     </html>
   );
