@@ -41,6 +41,7 @@ export function WelcomeCard() {
   const hidden = HIDDEN_ON.some((p) => pathname?.startsWith(p));
   const [state, setState] = React.useState<"off" | "open" | "closed">("off");
   const [said, setSaid] = React.useState(false);
+  const [said2, setSaid2] = React.useState(false);
   const closeRef = React.useRef<HTMLButtonElement>(null);
 
   React.useEffect(() => {
@@ -74,8 +75,10 @@ export function WelcomeCard() {
       root.setAttribute("data-welcome-open", "");
       const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const t = window.setTimeout(() => setSaid(true), reduced ? 0 : 1600);
+      const t2 = window.setTimeout(() => setSaid2(true), reduced ? 0 : 3800);
       return () => {
         window.clearTimeout(t);
+        window.clearTimeout(t2);
         root.removeAttribute("data-welcome-open");
       };
     }
@@ -101,6 +104,7 @@ export function WelcomeCard() {
 
   function reopen() {
     setSaid(true);
+    setSaid2(true);
     setState("open");
     trackEvent("welcome_card_reopen", { page: pathname });
   }
@@ -111,12 +115,12 @@ export function WelcomeCard() {
     <div className="mw" data-state={state}>
       {state === "open" ? (
         <div className="mw-card" role="dialog" aria-label="Message from Mustafa Bag">
-          <div className="mw-hand" aria-hidden="true">
-            👋
-          </div>
-          <div className="mw-face">
+          <div className="mw-fig">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/team/mustafa-welcome.webp" alt="Mustafa Bag" width={240} height={240} />
+            <img src="/team/mustafa-cutout.webp" alt="Mustafa Bag" width={320} height={320} />
+            <span className="mw-hand" aria-hidden="true">
+              👋
+            </span>
           </div>
           <button ref={closeRef} type="button" className="mw-x" onClick={close} aria-label="Close message">
             ×
@@ -137,17 +141,23 @@ export function WelcomeCard() {
               </div>
             )}
           </div>
+          {said2 ? (
+            <p className="mw-msg2">
+              Curious how we run your jobs? Every job lives in <b>ZAH Nexus</b>, the workspace we built in-house: live
+              status, checklists, review points and deadlines in one place.
+            </p>
+          ) : null}
           <div className="mw-acts">
             <a className="mw-p" href={siteConfig.bookingUrl} target="_blank" rel="noopener noreferrer">
               Book a 15-minute call with me
             </a>
             <div className="mw-row">
+              <Link className="mw-s" href="/nexus" onClick={() => trackEvent("welcome_card_nexus", { page: pathname })}>
+                Explore ZAH Nexus
+              </Link>
               <a className="mw-s" href={waHref} target="_blank" rel="noreferrer">
                 WhatsApp me
               </a>
-              <Link className="mw-s" href="/practice-check" onClick={() => trackEvent("welcome_card_check", { page: pathname })}>
-                2-minute check
-              </Link>
             </div>
           </div>
           <p className="mw-note">I reply within one working day.</p>
