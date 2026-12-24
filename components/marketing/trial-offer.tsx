@@ -158,6 +158,8 @@ export function TrialOffer() {
     let done = false;
     const fire = () => {
       if (done || !shouldShow()) return;
+      // Never stack on top of Mustafa's welcome card; try again on the next scroll or exit.
+      if (document.documentElement.hasAttribute("data-welcome-open")) return;
       done = true;
       setOpen(true);
       cleanup();
