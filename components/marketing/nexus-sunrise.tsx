@@ -56,6 +56,12 @@ export function NexusSunrise({ compact = false, className }: { compact?: boolean
     const svg = svgRef.current;
     if (!svg) return;
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Reveal the quote above the bridge (styled by [data-shown] .bridge-quote) once the art is on screen.
+    const box = svg.closest(".theme-navy");
+    const show = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { box?.setAttribute("data-shown", ""); show.disconnect(); }
+    }, { threshold: 0.2 });
+    show.observe(svg);
     const birds = FLOCK.map(([dx, dy, s]) => ({
       dx, dy, s,
       ph: Math.random() * 6.28, bob: Math.random() * 6.28, flap: 2.2 + Math.random() * 0.8,
@@ -97,7 +103,7 @@ export function NexusSunrise({ compact = false, className }: { compact?: boolean
     if (still) {
       fx = 150;
       draw(performance.now());
-      return;
+      return () => show.disconnect();
     }
     const io = new IntersectionObserver(([e]) => {
       visible = e.isIntersecting;
@@ -105,7 +111,7 @@ export function NexusSunrise({ compact = false, className }: { compact?: boolean
     });
     io.observe(svg);
     raf = requestAnimationFrame(loop);
-    return () => { io.disconnect(); cancelAnimationFrame(raf); };
+    return () => { io.disconnect(); show.disconnect(); cancelAnimationFrame(raf); };
   }, [compact]);
 
   // On phones, fade the floating WhatsApp button while the bridge is on screen so it never covers the art.
