@@ -430,3 +430,23 @@
 @media (prefers-reduced-motion: reduce) {
   .bridge-sun, .bridge-dawn, .bridge-quote { transform: none; opacity: 1; transition: none; }
 }
+
+/* Nexus sunrise bridge */
+.nxs-sun{animation:nxs-rise 5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes nxs-rise{from{transform:translateY(60px)}to{transform:translateY(0)}}
+.nxs-glow{animation:nxs-in 5s ease-out both,nxs-pulse 6s ease-in-out 5s infinite}
+.nxs-dawn{animation:nxs-in 5s ease-out both}
+@keyframes nxs-in{from{opacity:0}to{opacity:1}}
+@keyframes nxs-pulse{50%{opacity:.8}}
+.nxs-stars{animation:nxs-fade 5s ease-out both}
+@keyframes nxs-fade{to{opacity:.15}}
+.nxs-dot{animation:nxs-go 4.5s linear infinite}
+.nxs-back{animation-name:nxs-back;animation-delay:-.75s}
+.nxs-d2{animation-delay:-1.5s}.nxs-d3{animation-delay:-3s}
+.nxs-back.nxs-d2{animation-delay:-2.25s}.nxs-back.nxs-d3{animation-delay:-3.75s}
+@keyframes nxs-go{from{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}to{transform:translateX(308px);opacity:0}}
+@keyframes nxs-back{from{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}to{transform:translateX(-308px);opacity:0}}
+.nxs-shim{animation:nxs-shim 3s ease-in-out infinite alternate}
+@keyframes nxs-shim{to{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.nxs-sun,.nxs-glow,.nxs-dawn,.nxs-stars,.nxs-dot,.nxs-shim{animation:none}}
+@media (max-width:639px){[data-wa-float]{transition:opacity .3s}html[data-nxs-hide-wa] [data-wa-float]{opacity:0;pointer-events:none}}
