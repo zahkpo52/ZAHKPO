@@ -186,6 +186,7 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
     title: "Resources",
     links: [
       { label: "Practice Capacity Check", href: "/practice-check" },
+      { label: "PRACTICE / NEXT magazine", href: "/practice-next" },
       { label: "Blog", href: "/blog" },
       { label: "Case study", href: "/case-study" },
       { label: "Industries", href: "/industries" },

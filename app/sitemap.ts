@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/free-trial",
     "/practice-check",
     "/sample-working-papers",
+    "/practice-next",
     "/terms",
     "/accessibility",
   ];

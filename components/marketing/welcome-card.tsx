@@ -9,7 +9,7 @@ import { trackEvent } from "@/components/consent/consent-scripts";
 const CLOSED_KEY = "zah-welcome-closed";
 const SHOW_AGAIN_AFTER_DAYS = 7;
 const CONSENT_KEY = "zah-cookie-consent";
-const HIDDEN_ON = ["/contact", "/privacy", "/terms", "/accessibility", "/thank-you", "/practice-check"];
+const HIDDEN_ON = ["/practice-next", "/contact", "/privacy", "/terms", "/accessibility", "/thank-you", "/practice-check"];
 /** Desktop opens sooner; phones wait longer or until the visitor has scrolled, so the card never greets them before the page. */
 const DESKTOP_DELAY_MS = 3500;
 const PHONE_DELAY_MS = 8000;

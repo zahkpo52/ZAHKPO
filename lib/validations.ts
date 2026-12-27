@@ -38,3 +38,15 @@ export const contactSchema = z.object({
   website: z.string().optional(),
 });
 export type ContactValues = z.infer<typeof contactSchema>;
+
+/** PRACTICE / NEXT magazine request. */
+export const magazineSchema = z.object({
+  name: z.string().trim().min(1, "Please add your name").max(120),
+  firm: z.string().trim().min(1, "Please add your practice name").max(120),
+  email: z.string().min(1, "Email is required").email("Enter a valid email address"),
+  // Optional marketing consent: unticked by default, never required.
+  updates: z.boolean(),
+  // honeypot
+  website: z.string().optional(),
+});
+export type MagazineValues = z.infer<typeof magazineSchema>;
