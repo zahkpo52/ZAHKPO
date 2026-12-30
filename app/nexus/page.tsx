@@ -108,7 +108,7 @@ export default function NexusPage() {
           <div className="sh">
             <span className="l">A</span>
             <h2 className="serif">The real screens</h2>
-            <span className="r mono">Names hidden for confidentiality</span>
+            <span className="r mono">Shown with a made-up practice</span>
           </div>
           <div className="screens">
             <figure className="shot">
@@ -119,10 +119,10 @@ export default function NexusPage() {
                 <span>ZAH Nexus · Practice overview</span>
               </div>
               <Image
-                src="/images/nexus/nexus-dashboard.webp"
-                alt="ZAH Nexus practice overview: work needing attention by service, with clients, deliverables and team capacity"
+                src="/images/nexus/nexus-practice-dashboard.webp"
+                alt="ZAH Nexus dashboard for a UK practice: jobs needing approval, next filing dates and where every job stands"
                 width={1600}
-                height={708}
+                height={800}
                 sizes="(max-width: 900px) 100vw, 1100px"
               />
             </figure>
@@ -131,19 +131,19 @@ export default function NexusPage() {
                 <i />
                 <i />
                 <i />
-                <span>ZAH Nexus · VAT Hub</span>
+                <span>ZAH Nexus · VAT returns</span>
               </div>
               <Image
-                src="/images/nexus/nexus-vat-hub.webp"
-                alt="ZAH Nexus VAT Hub: active returns, overdue filings, deadlines and returns filed with HMRC"
-                width={1537}
-                height={802}
+                src="/images/nexus/nexus-vat-returns.webp"
+                alt="ZAH Nexus VAT returns for one quarter: each return from records needed to approved and filed"
+                width={1600}
+                height={800}
                 sizes="(max-width: 900px) 100vw, 1100px"
               />
             </figure>
           </div>
           <p className="illus">
-            Real ZAH Nexus screens. Practice and staff names are hidden to protect client confidentiality.
+            Real ZAH Nexus screens, shown with a made-up practice and made-up clients.
           </p>
           <div className="ctas">
             <a href={siteConfig.nexusDemoUrl} className="btn gold" target="_blank" rel="noopener noreferrer">
