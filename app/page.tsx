@@ -342,9 +342,14 @@ export default function HomePage() {
                   <b>Queries</b> sent back to your practice in one clear list
                 </li>
               </ul>
-              <Link href="/nexus" className="lnk">
-                More about ZAH Nexus →
-              </Link>
+              <div className="ctas">
+                <a href={siteConfig.nexusDemoUrl} className="btn gold" target="_blank" rel="noopener noreferrer">
+                  See the demo
+                </a>
+                <Link href="/nexus" className="lnk">
+                  More about ZAH Nexus →
+                </Link>
+              </div>
             </div>
             <div>
               <div className="shot">

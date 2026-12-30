@@ -17,6 +17,8 @@ export const siteConfig = {
   /** Microsoft Bookings page (Mustafa's 15-minute intro call). Bookings email the organiser and add the call to his Outlook calendar. */
   bookingUrl:
     "https://bookings.cloud.microsoft/bookwithme/user/98a26621776946378805589c4b3c3bb8@zahkpo.com/meetingtype/p27bWmhGC0qF3saty80IHg2?anonymous",
+  /** Public demo of ZAH Nexus: a made-up practice, no login, nothing is saved. */
+  nexusDemoUrl: "https://nexus.zahkpo.com/demo",
   contact: {
     phoneAlt: "+91 79999 83500",
     phoneAltHref: "+917999983500",
