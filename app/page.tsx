@@ -360,24 +360,24 @@ export default function HomePage() {
                   <span>ZAH Nexus · Practice overview</span>
                 </div>
                 <Image
-                  src="/images/nexus/nexus-dashboard.webp"
-                  alt="ZAH Nexus practice overview: work needing attention by service, with clients, deliverables and team capacity"
+                  src="/images/nexus/nexus-practice-dashboard.webp"
+                  alt="ZAH Nexus dashboard for a UK practice: jobs needing approval, next filing dates and where every job stands"
                   width={1600}
-                  height={708}
+                  height={800}
                   sizes="(max-width: 900px) 100vw, 700px"
                 />
               </div>
               <div className="shot small">
                 <Image
-                  src="/images/nexus/nexus-vat-hub.webp"
-                  alt="ZAH Nexus VAT Hub: active returns, overdue filings, deadlines and returns filed with HMRC"
-                  width={1537}
-                  height={802}
+                  src="/images/nexus/nexus-vat-returns.webp"
+                  alt="ZAH Nexus VAT returns for one quarter: each return from records needed to approved and filed"
+                  width={1600}
+                  height={800}
                   sizes="(max-width: 900px) 100vw, 420px"
                 />
               </div>
               <p className="illus">
-                Real ZAH Nexus screens. Practice and staff names are hidden to protect client confidentiality.
+                Real ZAH Nexus screens, shown with a made-up practice and made-up clients.
               </p>
             </div>
           </div>
