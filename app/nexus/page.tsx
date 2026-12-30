@@ -91,6 +91,9 @@ export default function NexusPage() {
               <Link href={TRIAL_HREF} className="btn">
                 Test us on 3 free jobs
               </Link>
+              <a href={siteConfig.nexusDemoUrl} className="btn gold" target="_blank" rel="noopener noreferrer">
+                See the demo
+              </a>
               <Link href="/contact" className="lnk">
                 See it on a call →
               </Link>
@@ -142,6 +145,12 @@ export default function NexusPage() {
           <p className="illus">
             Real ZAH Nexus screens. Practice and staff names are hidden to protect client confidentiality.
           </p>
+          <div className="ctas">
+            <a href={siteConfig.nexusDemoUrl} className="btn gold" target="_blank" rel="noopener noreferrer">
+              See the demo
+            </a>
+            <span className="demo-note">Click through Nexus yourself. A made-up practice, no login needed.</span>
+          </div>
         </div>
       </section>
 

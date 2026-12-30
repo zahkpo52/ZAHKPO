@@ -14,6 +14,10 @@
 .wp .sub{font-size:18px;color:#3a4a60;margin-top:18px;max-width:560px}
 .wp .btn{display:inline-block;background:#031833;color:#fff;font-weight:600;padding:14px 22px;border-radius:6px;text-decoration:none}
 .wp .btn:hover{background:#0b2a52}
+.wp .btn.gold{background:#e5b84a;color:#031833}
+.wp .btn.gold:hover{background:#f0c968}
+.wp .nx .demo-note{color:rgba(255,255,255,.78);font-size:15px}
+.wp .nxg .ctas .lnk{margin-top:0}
 .wp .lnk{font-weight:600;text-decoration:underline;text-underline-offset:6px}
 .wp .ctas{margin-top:26px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 .wp .freebox{margin-top:22px;display:flex;gap:16px;align-items:center;background:#fff4d6;border:2px solid #e5b84a;padding:14px 18px;max-width:540px;font-size:14.5px;color:#3a4a60}
